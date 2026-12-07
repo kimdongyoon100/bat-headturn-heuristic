@@ -24,28 +24,60 @@ python3 -m unittest discover -s tests -p test_analysis.py -v
 
 원문을 다시 해석해 결과를 계산하고, 장면 연결·저장된 판정·원본 CSV 해시를 확인합니다. Windows에서는 `python3` 대신 `python`을 사용하면 됩니다.
 
+## 실제 평가 오디오 다운로드
+
+[평가 데이터 릴리스](https://github.com/kimdongyoon100/bat-headturn-heuristic/releases/tag/evaluation-audio-v1)에 **평가에 실제 입력한 WAV 720개**와 원본 40클립을 공개했습니다. 새로 생성한 음원이 아니라 기존 파일을 그대로 묶었습니다.
+
+| 묶음 | 장면 수 | WAV 수 | 내용 |
+|---|---:|---:|---|
+| `headturn` | 160 | 320 | 86.25% 평가의 30°·70° 청취 오디오 |
+| `baseline` | 400 | 400 | 초기 정면 청취 A/B 평가 오디오 |
+| `sources` | — | 40 | 공간 렌더링 전 원본 클립과 선택된 메타데이터 |
+
+Python 표준 라이브러리만으로 다운로드·압축 해제·SHA256 검증을 수행합니다. **86.25% 실험에 필요한 오디오만** 받으려면:
+
+```bash
+python3 tools/download_evaluation_audio.py --mode headturn
+```
+
+초기 정면 평가까지 포함한 전체 720개를 받거나, 이미 받은 파일을 다시 검사하려면:
+
+```bash
+python3 tools/download_evaluation_audio.py --mode both
+python3 tools/download_evaluation_audio.py --mode both --verify-only
+```
+
+파일은 `work/audio/headturn/` 및 `work/audio/baseline/`에 저장됩니다. 각 `manifest.json`은 실제 각도, 클립 ID, 오디오 상대 경로와 파일별 SHA256을 담고 있으며 아래 추론 명령에 바로 사용할 수 있습니다. 모델 가중치는 별도로 준비합니다.
+
+원본 40클립 다운로드와 장면 연결 방법은 [데이터 안내](docs/dataset.md)에 있습니다. 데이터는 원본 배포처가 표시한 **CC BY-NC 4.0(비상업적 사용)** 조건과 FABIAN HRIR의 출처 고지를 함께 보존합니다. 자세한 조건은 [DATA_LICENSE.md](docs/DATA_LICENSE.md)를 확인해 주세요.
+
 ## 구성
 
 ```text
 results/                    원본 400장면 A/B 및 160장면 회전 결과
 data/clips.csv              고정된 40클립 ID·종류·원본 SHA256
+data/*manifest.json         평가 오디오 경로·장면 정보·파일별 SHA256
+data/evaluation_audio.json  릴리스 다운로드 주소·압축 파일 SHA256
 src/analyze_results.py      원문 기반 재채점
 src/render_audio.py         정확한 HRIR 각도로 바이노럴 오디오 생성
 src/infer_bat.py            동결 BAT 추론
 tools/setup_runtime.py      고정 upstream + 추론에 필요한 최소 패치 적용
+tools/download_evaluation_audio.py  실제 평가 오디오 다운로드·검증
 patches/                   런타임 패치와 소스 해시
 tests/                     채점·공간 렌더링 검증
 docs/experiment.md         질문, 데이터, 휴리스틱, 결과 및 해석 범위
 docs/runtime.md            모델·의존성·실행 환경
 ```
 
-체크포인트, AudioSet 원본, HRIR 및 생성 WAV는 Git에 포함하지 않습니다. 새 실행의 오디오·결과·캐시는 Git에서 제외되는 `work/`에 저장합니다. 보관 결과인 `results/`는 덮어쓰지 않습니다.
+대용량 WAV는 Git 이력 대신 위 릴리스에서 제공합니다. 체크포인트와 HRIR 파일은 별도로 준비합니다. 내려받은 데이터와 새 실행의 오디오·결과·캐시는 Git에서 제외되는 `work/`에 저장합니다. 보관 결과인 `results/`는 덮어쓰지 않습니다.
 
 ## 오디오부터 다시 실행하기
 
 아래는 선택 사항입니다. **저장 결과 재집계**와 **새 BAT 추론**을 구분합니다.
 
-### 1. 고정 클립과 HRIR로 오디오 생성
+### 1. 오디오 준비
+
+위 다운로드 명령으로 실제 평가 오디오를 받았다면 렌더링을 생략하고 **2. 기존 BAT로 추론**으로 이동합니다. 원본 클립에서 직접 렌더링하려는 경우에만 다음 절차를 실행합니다.
 
 AudioSet의 `metadata/eval.json` 및 해당 40개 WAV, 원래 FABIAN `head_related_impulse_responses.sofa`를 준비합니다. 클립과 SOFA의 해시가 다르면 중단하며, 가까운 각도로 반올림하거나 보간하지 않습니다.
 

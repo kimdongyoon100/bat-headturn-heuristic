@@ -1,0 +1,7 @@
+{
+  "name": "bat-evaluation-sources-v1.tar.gz",
+  "sha256": "46cc72e4a20176b93af85609c486a2ddf54d10e47690e5276ddc09a8b5d51539",
+  "size_bytes": 21789345,
+  "wav_count": 40,
+  "url": "https://github.com/kimdongyoon100/bat-headturn-heuristic/releases/download/evaluation-audio-v1/bat-evaluation-sources-v1.tar.gz"
+}

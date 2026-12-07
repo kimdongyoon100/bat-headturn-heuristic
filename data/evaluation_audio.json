@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "release_tag": "evaluation-audio-v1",
+  "repo": "kimdongyoon100/bat-headturn-heuristic",
+  "assets": [
+    {
+      "name": "bat-evaluation-baseline-v1.tar.gz",
+      "mode": "baseline",
+      "sha256": "9307ea765343f365a84616f16cbeabc342bd70cd3702037da383f4cd80171ad3",
+      "size_bytes": 941753167,
+      "scene_count": 400,
+      "wav_count": 400,
+      "uncompressed_audio_bytes": 1024023200,
+      "manifest_sha256": "382eeaf8df3695ab063957c9b34426de85a776fa347e25990c456bb44a0c5a2d",
+      "extra_files": {
+        "DATA_LICENSE.md": "d122cd1d611d1feb49acb56ca18efdf5d22c848a12deb22d817b754d35a5bcb9"
+      },
+      "url": "https://github.com/kimdongyoon100/bat-headturn-heuristic/releases/download/evaluation-audio-v1/bat-evaluation-baseline-v1.tar.gz"
+    },
+    {
+      "name": "bat-evaluation-headturn-v1.tar.gz",
+      "mode": "headturn",
+      "sha256": "1e5befde3dc28f8382b20fae0eebf71e8d123fd0fcecff32e9d82a3b672041c9",
+      "size_bytes": 753063560,
+      "scene_count": 160,
+      "wav_count": 320,
+      "uncompressed_audio_bytes": 819218560,
+      "manifest_sha256": "30dea620646c947ae8a02e00c7ec555171f7eeb30ae982f2b6e322d1f4855645",
+      "extra_files": {
+        "DATA_LICENSE.md": "d122cd1d611d1feb49acb56ca18efdf5d22c848a12deb22d817b754d35a5bcb9"
+      },
+      "url": "https://github.com/kimdongyoon100/bat-headturn-heuristic/releases/download/evaluation-audio-v1/bat-evaluation-headturn-v1.tar.gz"
+    }
+  ]
+}

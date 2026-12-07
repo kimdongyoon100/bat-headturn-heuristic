@@ -1,0 +1,2802 @@
+[
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "Y-MaA9JUGSBI",
+    "actual_angle_deg": 0,
+    "audio_path": "Y-MaA9JUGSBI_right_000.wav",
+    "audio_sha256": "5a86452f3d2b2f1a3b8ab054ba98792d83ae9ad4c74beeaa8c8d433a0fb82576"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "Y-MaA9JUGSBI",
+    "actual_angle_deg": 20,
+    "audio_path": "Y-MaA9JUGSBI_right_020.wav",
+    "audio_sha256": "3691403820e6246f043e178e4a775419ae28a5aaed9570a97e4c9dfa32d1f7ec"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "Y-MaA9JUGSBI",
+    "actual_angle_deg": 40,
+    "audio_path": "Y-MaA9JUGSBI_right_040.wav",
+    "audio_sha256": "9011eeedde3015ea0e195fe0e3c7813fe9382136baeafcf30507e01fb93c4d29"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "Y-MaA9JUGSBI",
+    "actual_angle_deg": 60,
+    "audio_path": "Y-MaA9JUGSBI_right_060.wav",
+    "audio_sha256": "d78cad7af169e8e56319343cd1443735f336305dc0fa55d441d65bd232fdafbd"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "Y-MaA9JUGSBI",
+    "actual_angle_deg": 80,
+    "audio_path": "Y-MaA9JUGSBI_right_080.wav",
+    "audio_sha256": "431efdb2ee6fabbfc488a657f071ac5bd15e8b7843d2e263c0a4a1f9219164bc"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "Y-MaA9JUGSBI",
+    "actual_angle_deg": 100,
+    "audio_path": "Y-MaA9JUGSBI_right_100.wav",
+    "audio_sha256": "68930fac4e97a4a4d55cf90daf5b0d3c5c86752f48a8df27e4bdb3ae303344b9"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "Y-MaA9JUGSBI",
+    "actual_angle_deg": 120,
+    "audio_path": "Y-MaA9JUGSBI_right_120.wav",
+    "audio_sha256": "1c849cf86913364fd529c636a571a6f7a99353a383d3413a88fa3406e883e7b3"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "Y-MaA9JUGSBI",
+    "actual_angle_deg": 140,
+    "audio_path": "Y-MaA9JUGSBI_right_140.wav",
+    "audio_sha256": "c0d1e9f156e09a69d6fb7d2e1368f493345254f5c378a73e2cf411c30100f1e4"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "Y-MaA9JUGSBI",
+    "actual_angle_deg": 160,
+    "audio_path": "Y-MaA9JUGSBI_right_160.wav",
+    "audio_sha256": "65b28b38bd8284473dfe203903b9e5fecd27af3d2cbd995a6778ea9bdf38f31e"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "Y-MaA9JUGSBI",
+    "actual_angle_deg": 180,
+    "audio_path": "Y-MaA9JUGSBI_right_180.wav",
+    "audio_sha256": "11a01d6d6830cfc1862cc211e53137bc9f8880d5fd69c4e8ecb282fddad59ef2"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "YDta8pxQilKY",
+    "actual_angle_deg": 0,
+    "audio_path": "YDta8pxQilKY_right_000.wav",
+    "audio_sha256": "4aff5fb07e1751544a57274664b2566758654846b7934db4cf3172d5c0eec8ca"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "YDta8pxQilKY",
+    "actual_angle_deg": 20,
+    "audio_path": "YDta8pxQilKY_right_020.wav",
+    "audio_sha256": "9531e262c6b733b08be04de030de67493b82eb2a3399605987672e6666983b39"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "YDta8pxQilKY",
+    "actual_angle_deg": 40,
+    "audio_path": "YDta8pxQilKY_right_040.wav",
+    "audio_sha256": "130a723ad18401162e50df24006910e9a8d8f30a2bd0f224afdb98a475766947"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "YDta8pxQilKY",
+    "actual_angle_deg": 60,
+    "audio_path": "YDta8pxQilKY_right_060.wav",
+    "audio_sha256": "e287090d1ae861fbddbfafae7fa316dc0145a5f2f6416ef862435b07ba33a3da"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "YDta8pxQilKY",
+    "actual_angle_deg": 80,
+    "audio_path": "YDta8pxQilKY_right_080.wav",
+    "audio_sha256": "7981efdb7d16ec23b40cbe94750111d8b2bbc0618d688e5e35ed84148ccb293f"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "YDta8pxQilKY",
+    "actual_angle_deg": 100,
+    "audio_path": "YDta8pxQilKY_right_100.wav",
+    "audio_sha256": "aa16989c8ffcf8996db6e2ed6499579d9d8a74966c27e50bf1d4a2b0b2b8dd3f"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "YDta8pxQilKY",
+    "actual_angle_deg": 120,
+    "audio_path": "YDta8pxQilKY_right_120.wav",
+    "audio_sha256": "38f5d65ab0a9601f8eaf66bcb9df462255d999dbebc12dadbaa7f893ce8bea64"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "YDta8pxQilKY",
+    "actual_angle_deg": 140,
+    "audio_path": "YDta8pxQilKY_right_140.wav",
+    "audio_sha256": "4b84817627541c190b6f4da5a514b5ad23da42fb042c15b928924d56122a8f85"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "YDta8pxQilKY",
+    "actual_angle_deg": 160,
+    "audio_path": "YDta8pxQilKY_right_160.wav",
+    "audio_sha256": "e28dd45dee3ce2d46e4c0bec8a7b5017f8291d2541994a17896d58199185d045"
+  },
+  {
+    "sound_type": "Ringtone",
+    "clip_id": "YDta8pxQilKY",
+    "actual_angle_deg": 180,
+    "audio_path": "YDta8pxQilKY_right_180.wav",
+    "audio_sha256": "ea6df1e7c8bc5963e1d6baad870909bb5f927523524fdbecf7955ecb0888a33d"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y3NRu3vNRFxU",
+    "actual_angle_deg": 0,
+    "audio_path": "Y3NRu3vNRFxU_right_000.wav",
+    "audio_sha256": "2fc8c8557278117c6b9bdaf7b8d21fbba45f31bdb5c62971acbc476bcae0f4a1"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y3NRu3vNRFxU",
+    "actual_angle_deg": 20,
+    "audio_path": "Y3NRu3vNRFxU_right_020.wav",
+    "audio_sha256": "3fb90efadfdda4c87016296e07920537dd2d58b33abc1da08a3b377943300ce4"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y3NRu3vNRFxU",
+    "actual_angle_deg": 40,
+    "audio_path": "Y3NRu3vNRFxU_right_040.wav",
+    "audio_sha256": "c3058b79ab868d5965da55b5183c844f548ed1178aac2e9869aa5fecfc599cc6"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y3NRu3vNRFxU",
+    "actual_angle_deg": 60,
+    "audio_path": "Y3NRu3vNRFxU_right_060.wav",
+    "audio_sha256": "9b224663b1fd31b872a9111ebb5075ceb75652a9361d22e62893e4388fb9b96a"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y3NRu3vNRFxU",
+    "actual_angle_deg": 80,
+    "audio_path": "Y3NRu3vNRFxU_right_080.wav",
+    "audio_sha256": "06a2b94ee295a9ac33c887fdeadb0394989951f00a6ab33c29a1ffbd28ef66dc"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y3NRu3vNRFxU",
+    "actual_angle_deg": 100,
+    "audio_path": "Y3NRu3vNRFxU_right_100.wav",
+    "audio_sha256": "b3fdf0d49f4b4e4e20c223c90112aead7adb137ff06fb1c1d267ca50cca04769"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y3NRu3vNRFxU",
+    "actual_angle_deg": 120,
+    "audio_path": "Y3NRu3vNRFxU_right_120.wav",
+    "audio_sha256": "35a539d59ce3ca14d7fbb05d269c3b302ad06c639e2049e87504415e23748672"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y3NRu3vNRFxU",
+    "actual_angle_deg": 140,
+    "audio_path": "Y3NRu3vNRFxU_right_140.wav",
+    "audio_sha256": "cef39996eebd7619bbcb457ce45bd12f47110abed8d034e367db1cfde82736ef"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y3NRu3vNRFxU",
+    "actual_angle_deg": 160,
+    "audio_path": "Y3NRu3vNRFxU_right_160.wav",
+    "audio_sha256": "69564800ee99af3cd2497e8d3d9338524b9ee1b6edc02df663bd2d7ae570e812"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y3NRu3vNRFxU",
+    "actual_angle_deg": 180,
+    "audio_path": "Y3NRu3vNRFxU_right_180.wav",
+    "audio_sha256": "fa6dbdf451e1cbee19e9b02241ed697b3f6a0563d7c48b8afb9a3c6efd5522f9"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y8TWtLCjUI5I",
+    "actual_angle_deg": 0,
+    "audio_path": "Y8TWtLCjUI5I_right_000.wav",
+    "audio_sha256": "56ce9a973cf5343599cacfca83afb2375f26a36edf1f41d54da6576b35c949e9"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y8TWtLCjUI5I",
+    "actual_angle_deg": 20,
+    "audio_path": "Y8TWtLCjUI5I_right_020.wav",
+    "audio_sha256": "901a471e67ff30d60589d5252b854c0f8ba420d230b6a1f7b902b733fd13edd8"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y8TWtLCjUI5I",
+    "actual_angle_deg": 40,
+    "audio_path": "Y8TWtLCjUI5I_right_040.wav",
+    "audio_sha256": "f3c72c61258f4d29b9a95ca5dbc96838d8ac1cd7e7e1b87ab02a062a3a722a57"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y8TWtLCjUI5I",
+    "actual_angle_deg": 60,
+    "audio_path": "Y8TWtLCjUI5I_right_060.wav",
+    "audio_sha256": "15769553a4119a5d689e6fed9cdb74d939ac24b7fc301985401fc5e90d504744"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y8TWtLCjUI5I",
+    "actual_angle_deg": 80,
+    "audio_path": "Y8TWtLCjUI5I_right_080.wav",
+    "audio_sha256": "016dfd6cada20c78873387874033be795d317603a03f87c9f860764ae35f9fbc"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y8TWtLCjUI5I",
+    "actual_angle_deg": 100,
+    "audio_path": "Y8TWtLCjUI5I_right_100.wav",
+    "audio_sha256": "f37a57a720b7ec27665473e66bc72fca69521a080d15d6bd401726efa144a349"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y8TWtLCjUI5I",
+    "actual_angle_deg": 120,
+    "audio_path": "Y8TWtLCjUI5I_right_120.wav",
+    "audio_sha256": "03ff9d2e700fd23dc9f6f201ae5bb51d924c5958d8777a8bf8390aad1154a76d"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y8TWtLCjUI5I",
+    "actual_angle_deg": 140,
+    "audio_path": "Y8TWtLCjUI5I_right_140.wav",
+    "audio_sha256": "0702e5f0295bcdb976915082176e4b3019bbd73f014e4a2f2b9eb45136e02fce"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y8TWtLCjUI5I",
+    "actual_angle_deg": 160,
+    "audio_path": "Y8TWtLCjUI5I_right_160.wav",
+    "audio_sha256": "f928c05768e6e0ccf010158633bd3abcc0fb15fdcdc72ffa570285ea010d6494"
+  },
+  {
+    "sound_type": "Bark",
+    "clip_id": "Y8TWtLCjUI5I",
+    "actual_angle_deg": 180,
+    "audio_path": "Y8TWtLCjUI5I_right_180.wav",
+    "audio_sha256": "08afd69397cc9616a041a03cc395b86c77746d0530ea591ba3471ddc3c2fc402"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-1nilez17Dg",
+    "actual_angle_deg": 0,
+    "audio_path": "Y-1nilez17Dg_right_000.wav",
+    "audio_sha256": "a16c69f09233f2a387ab2c98dcc90af418ce867113a466f36a14a2eb46568c43"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-1nilez17Dg",
+    "actual_angle_deg": 20,
+    "audio_path": "Y-1nilez17Dg_right_020.wav",
+    "audio_sha256": "7edf1d179e969846e76f6dbddb18efa699801876ce3a0d9bd8119dbcd572901c"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-1nilez17Dg",
+    "actual_angle_deg": 40,
+    "audio_path": "Y-1nilez17Dg_right_040.wav",
+    "audio_sha256": "5ae5b7f8192c857e5502ed72ef076c66ce3c939d769ea960adcc6ebc649204ea"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-1nilez17Dg",
+    "actual_angle_deg": 60,
+    "audio_path": "Y-1nilez17Dg_right_060.wav",
+    "audio_sha256": "093c85c3bc726f87ed3e43a9a8f35a33f702a6c5914ea9db7a3176b74c642fc5"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-1nilez17Dg",
+    "actual_angle_deg": 80,
+    "audio_path": "Y-1nilez17Dg_right_080.wav",
+    "audio_sha256": "1c2ca97ebc45ee77cf762cf111ba6be07a6584802dc76c5c4128a190340b26e9"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-1nilez17Dg",
+    "actual_angle_deg": 100,
+    "audio_path": "Y-1nilez17Dg_right_100.wav",
+    "audio_sha256": "fd3d6edd1c788c48f9fb332b3edb5f73daa3342040de2512192f5d1eb0c31179"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-1nilez17Dg",
+    "actual_angle_deg": 120,
+    "audio_path": "Y-1nilez17Dg_right_120.wav",
+    "audio_sha256": "225a999124ba338f18cfa381fd3d230ec9dfc0b134ca3fa3d2b0915b760d51b4"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-1nilez17Dg",
+    "actual_angle_deg": 140,
+    "audio_path": "Y-1nilez17Dg_right_140.wav",
+    "audio_sha256": "99ec192bdeaf6c09cc4c647eaeb69aff9241be5f2323b974f05029ddf32f601a"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-1nilez17Dg",
+    "actual_angle_deg": 160,
+    "audio_path": "Y-1nilez17Dg_right_160.wav",
+    "audio_sha256": "5260fbebfb000b2daded118b51ce15faf26fe26aeb37f45b9a353a1d9464a832"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-1nilez17Dg",
+    "actual_angle_deg": 180,
+    "audio_path": "Y-1nilez17Dg_right_180.wav",
+    "audio_sha256": "4f28df411a136377ab172823403d8f230676d339c663a823c6d298679e61f40e"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-21_SXelVNo",
+    "actual_angle_deg": 0,
+    "audio_path": "Y-21_SXelVNo_right_000.wav",
+    "audio_sha256": "94f10fda9388447aa40dcc4e7630be8f473ee4d5aed01b88b82c97777384bd1e"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-21_SXelVNo",
+    "actual_angle_deg": 20,
+    "audio_path": "Y-21_SXelVNo_right_020.wav",
+    "audio_sha256": "d357ce90b1b18a7df841cbc04dae5bcebf09194212401e3e508c95b45b04151f"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-21_SXelVNo",
+    "actual_angle_deg": 40,
+    "audio_path": "Y-21_SXelVNo_right_040.wav",
+    "audio_sha256": "ca5e617fc6432cde1280f3dfae28c034b7759709abd274d8a746636e600d3f77"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-21_SXelVNo",
+    "actual_angle_deg": 60,
+    "audio_path": "Y-21_SXelVNo_right_060.wav",
+    "audio_sha256": "2abe0ac869eb4dbe7ecfdab51bdd3a51fa4f66e5d289ca8c9da136a9aa38312f"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-21_SXelVNo",
+    "actual_angle_deg": 80,
+    "audio_path": "Y-21_SXelVNo_right_080.wav",
+    "audio_sha256": "9cd13eb7ba81a086c3e4275b551567a91ecfd78b3c4b80d3a53733d00a57461a"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-21_SXelVNo",
+    "actual_angle_deg": 100,
+    "audio_path": "Y-21_SXelVNo_right_100.wav",
+    "audio_sha256": "791343d8cb3d1b34da5ab1df94028c304bdbdf5ba9d45a239d4c27b0b5a3f1ed"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-21_SXelVNo",
+    "actual_angle_deg": 120,
+    "audio_path": "Y-21_SXelVNo_right_120.wav",
+    "audio_sha256": "f80553f28472455293e3937116719fbfc33570cab839db59642d9df96a299b21"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-21_SXelVNo",
+    "actual_angle_deg": 140,
+    "audio_path": "Y-21_SXelVNo_right_140.wav",
+    "audio_sha256": "3af8c441f4cb58bf9225f01a9dd308b5dd8968eb0c50ecc51ec85312fc20da9d"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-21_SXelVNo",
+    "actual_angle_deg": 160,
+    "audio_path": "Y-21_SXelVNo_right_160.wav",
+    "audio_sha256": "dc5518a4cc3e7b4755ab2678fd10769d848d8b15ebee139f733072e86ffa325f"
+  },
+  {
+    "sound_type": "Speech",
+    "clip_id": "Y-21_SXelVNo",
+    "actual_angle_deg": 180,
+    "audio_path": "Y-21_SXelVNo_right_180.wav",
+    "audio_sha256": "b4d7922e1903c46f4e193284eb17344d8df4d5f7f8407e9b74b18127e5fca453"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "YCzhsbdoRfr0",
+    "actual_angle_deg": 0,
+    "audio_path": "YCzhsbdoRfr0_right_000.wav",
+    "audio_sha256": "45a0303eeea6beb4bb74f05cde1e09974c7a8712c66fb9020d5f57427d597acc"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "YCzhsbdoRfr0",
+    "actual_angle_deg": 20,
+    "audio_path": "YCzhsbdoRfr0_right_020.wav",
+    "audio_sha256": "a20f00065fd66808946518bccfe8e308c7087f052c04c9bbce668938bcc19ac3"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "YCzhsbdoRfr0",
+    "actual_angle_deg": 40,
+    "audio_path": "YCzhsbdoRfr0_right_040.wav",
+    "audio_sha256": "35f4f8daf42edd79984fd40182ae24ccce1bb52f195d179120847740abd94f2f"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "YCzhsbdoRfr0",
+    "actual_angle_deg": 60,
+    "audio_path": "YCzhsbdoRfr0_right_060.wav",
+    "audio_sha256": "7fdfc429b3692f9c4014ee9d4a3abe7e662977c80504b8a9842ccb8221c82c16"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "YCzhsbdoRfr0",
+    "actual_angle_deg": 80,
+    "audio_path": "YCzhsbdoRfr0_right_080.wav",
+    "audio_sha256": "70ef8c23567207653a73d35acedf9082dd89ee03d7daf80a4b2904ebbade1172"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "YCzhsbdoRfr0",
+    "actual_angle_deg": 100,
+    "audio_path": "YCzhsbdoRfr0_right_100.wav",
+    "audio_sha256": "f2ce6685f3647d7bd768abcfe71e8f4c86de6665fe25ef6581d2c202339e5495"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "YCzhsbdoRfr0",
+    "actual_angle_deg": 120,
+    "audio_path": "YCzhsbdoRfr0_right_120.wav",
+    "audio_sha256": "e13618a52f67e8a6295dc9d462f70da7c7af54e818c0059bf67e1757b0b86035"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "YCzhsbdoRfr0",
+    "actual_angle_deg": 140,
+    "audio_path": "YCzhsbdoRfr0_right_140.wav",
+    "audio_sha256": "468b4569c73f4a1625443ea92b38bdf27cb06da8be59d6ce4ca2f866d3bbf790"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "YCzhsbdoRfr0",
+    "actual_angle_deg": 160,
+    "audio_path": "YCzhsbdoRfr0_right_160.wav",
+    "audio_sha256": "d75fabc90bc5d5fbfe0a357591b122a8e6b0f3c47af02a5c20d3ebd50fa5cb11"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "YCzhsbdoRfr0",
+    "actual_angle_deg": 180,
+    "audio_path": "YCzhsbdoRfr0_right_180.wav",
+    "audio_sha256": "b875cb793e4aff7a3c05ebb436908af242b558f67df4107648c03d51ef83b534"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "Yz8Wjdss5uMg",
+    "actual_angle_deg": 0,
+    "audio_path": "Yz8Wjdss5uMg_right_000.wav",
+    "audio_sha256": "ebf7cd0d12216e37f6716f60aa3bf21ea09bd6798a0e725a84c62315f4c2d9ef"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "Yz8Wjdss5uMg",
+    "actual_angle_deg": 20,
+    "audio_path": "Yz8Wjdss5uMg_right_020.wav",
+    "audio_sha256": "3634532bc172cd9a300250e1c7f7d8d45fd739dddd85b65c1dc8c1ccfb66ac8c"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "Yz8Wjdss5uMg",
+    "actual_angle_deg": 40,
+    "audio_path": "Yz8Wjdss5uMg_right_040.wav",
+    "audio_sha256": "eae7e18cdcc085fc69974b76171376fe44e9285371aaab2f47b209805e0fedc8"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "Yz8Wjdss5uMg",
+    "actual_angle_deg": 60,
+    "audio_path": "Yz8Wjdss5uMg_right_060.wav",
+    "audio_sha256": "f34bf68ca183ef68f56a95254e4a8dda2c9c2c49581ab55bb3c97e7888435dcf"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "Yz8Wjdss5uMg",
+    "actual_angle_deg": 80,
+    "audio_path": "Yz8Wjdss5uMg_right_080.wav",
+    "audio_sha256": "eed537008e2908f7f09b62bf0664a7fa85228206064ba909c46ff7ad3ca9c310"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "Yz8Wjdss5uMg",
+    "actual_angle_deg": 100,
+    "audio_path": "Yz8Wjdss5uMg_right_100.wav",
+    "audio_sha256": "81fbd349e339b07d8cc284c3c1b5106173eddfe1ec49c15421cbb5a99aba1d6b"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "Yz8Wjdss5uMg",
+    "actual_angle_deg": 120,
+    "audio_path": "Yz8Wjdss5uMg_right_120.wav",
+    "audio_sha256": "36353a9d0491ad86e284e527f5588da2829c152e839ef00320d24a7725f9aacf"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "Yz8Wjdss5uMg",
+    "actual_angle_deg": 140,
+    "audio_path": "Yz8Wjdss5uMg_right_140.wav",
+    "audio_sha256": "3f2a4d223d1ed04739f5c41612832fb545dedd3b4e73a6fdc7a6b82463b0c440"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "Yz8Wjdss5uMg",
+    "actual_angle_deg": 160,
+    "audio_path": "Yz8Wjdss5uMg_right_160.wav",
+    "audio_sha256": "06968a510cdc436a8019290cfb835da396f7d7a4d3d60e4e4f31be8e96e9e5af"
+  },
+  {
+    "sound_type": "Piano",
+    "clip_id": "Yz8Wjdss5uMg",
+    "actual_angle_deg": 180,
+    "audio_path": "Yz8Wjdss5uMg_right_180.wav",
+    "audio_sha256": "f9342bd1082fa7dc3e2366aeb894628379c837f035581e8dea3c1cba606f5daa"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "YIf1yxmaJ14M",
+    "actual_angle_deg": 0,
+    "audio_path": "YIf1yxmaJ14M_right_000.wav",
+    "audio_sha256": "8d6164a5850e3b6ec208954269a0df7207497176dd99cc57c6c5a21f506fe3f2"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "YIf1yxmaJ14M",
+    "actual_angle_deg": 20,
+    "audio_path": "YIf1yxmaJ14M_right_020.wav",
+    "audio_sha256": "a8b291810ef14c461c45fe9f8dd7dc946d16951ca5c7981560520269c237a191"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "YIf1yxmaJ14M",
+    "actual_angle_deg": 40,
+    "audio_path": "YIf1yxmaJ14M_right_040.wav",
+    "audio_sha256": "07615717cfb1661acbf93ff3b6e7e717fae59c6347c0de6a25399dd19eaadfec"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "YIf1yxmaJ14M",
+    "actual_angle_deg": 60,
+    "audio_path": "YIf1yxmaJ14M_right_060.wav",
+    "audio_sha256": "a8c5562583e5ec902de6f5dd4c00d9f30399b9c7ee2f91d5b928cfc36e78769f"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "YIf1yxmaJ14M",
+    "actual_angle_deg": 80,
+    "audio_path": "YIf1yxmaJ14M_right_080.wav",
+    "audio_sha256": "1e1393953760c4a8509a0f5e55645fa6bc74692dde40969fa8a23f73abf6cfc5"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "YIf1yxmaJ14M",
+    "actual_angle_deg": 100,
+    "audio_path": "YIf1yxmaJ14M_right_100.wav",
+    "audio_sha256": "8d37422b1051bba7a27c27fa78f69e06951b9faddaa0149a51fd7fdde00daff8"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "YIf1yxmaJ14M",
+    "actual_angle_deg": 120,
+    "audio_path": "YIf1yxmaJ14M_right_120.wav",
+    "audio_sha256": "a8011cc907823b0d6b05bf5497cf3d4e595dab435095e036c193cc21808c0a0c"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "YIf1yxmaJ14M",
+    "actual_angle_deg": 140,
+    "audio_path": "YIf1yxmaJ14M_right_140.wav",
+    "audio_sha256": "c114e6922600dfaf1dd14f8acdd73b5c06d2bd5a9a3b041e1f1789cfed08a05c"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "YIf1yxmaJ14M",
+    "actual_angle_deg": 160,
+    "audio_path": "YIf1yxmaJ14M_right_160.wav",
+    "audio_sha256": "14e4216a6a1dc7706add6bd3fb059b99f8e253fde1ea0e06af5912ee032c596a"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "YIf1yxmaJ14M",
+    "actual_angle_deg": 180,
+    "audio_path": "YIf1yxmaJ14M_right_180.wav",
+    "audio_sha256": "5033a38864f129a13da3e4e6e28701e7132097c83be16cbdc292f1be6ff87c1d"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "Y-nlkWWphiaM",
+    "actual_angle_deg": 0,
+    "audio_path": "Y-nlkWWphiaM_right_000.wav",
+    "audio_sha256": "af8668fc2c3bb2da40185c05a529015aa4680b4e1dc017027265ddaa94d4af8f"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "Y-nlkWWphiaM",
+    "actual_angle_deg": 20,
+    "audio_path": "Y-nlkWWphiaM_right_020.wav",
+    "audio_sha256": "2d10cea5d342173e4ece8df519d46a54f4d2b10926ba19b19bef72c4112f0f4a"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "Y-nlkWWphiaM",
+    "actual_angle_deg": 40,
+    "audio_path": "Y-nlkWWphiaM_right_040.wav",
+    "audio_sha256": "d612d30088828c4f3ffe105097657bb49302d3186edc371cae0afb9b79be8488"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "Y-nlkWWphiaM",
+    "actual_angle_deg": 60,
+    "audio_path": "Y-nlkWWphiaM_right_060.wav",
+    "audio_sha256": "a9d0b23b192b5c596628ff0998eeb7a93738d3a0fc1077c9accffa537279edb5"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "Y-nlkWWphiaM",
+    "actual_angle_deg": 80,
+    "audio_path": "Y-nlkWWphiaM_right_080.wav",
+    "audio_sha256": "e66c46b82d2e95dae60a8aa8a60a394a9178b2e5c2b56a5d87ae0c206651326f"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "Y-nlkWWphiaM",
+    "actual_angle_deg": 100,
+    "audio_path": "Y-nlkWWphiaM_right_100.wav",
+    "audio_sha256": "156ed38618430243d69348cf593d51642b886a8eaf9f1e42d413bc73b00ae995"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "Y-nlkWWphiaM",
+    "actual_angle_deg": 120,
+    "audio_path": "Y-nlkWWphiaM_right_120.wav",
+    "audio_sha256": "c1d6fc6eac1b4d9321cdb5eb06ab6c5aeff8156df728914e4dbd50306a75dd30"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "Y-nlkWWphiaM",
+    "actual_angle_deg": 140,
+    "audio_path": "Y-nlkWWphiaM_right_140.wav",
+    "audio_sha256": "e7c217b6176216476a15fe3a2779e2647573fd6c4f076b5123de20e31bd30282"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "Y-nlkWWphiaM",
+    "actual_angle_deg": 160,
+    "audio_path": "Y-nlkWWphiaM_right_160.wav",
+    "audio_sha256": "836103ced08263a2328481d00dc5b5b2e2036ee6daef05603f7ef78eef034182"
+  },
+  {
+    "sound_type": "Acoustic guitar",
+    "clip_id": "Y-nlkWWphiaM",
+    "actual_angle_deg": 180,
+    "audio_path": "Y-nlkWWphiaM_right_180.wav",
+    "audio_sha256": "ee0d26cdcda9cd4d8f3a2590ff26fe76dad5bc664582e5aa1ed566eb974efb3c"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y0jiu0RNizU8",
+    "actual_angle_deg": 0,
+    "audio_path": "Y0jiu0RNizU8_right_000.wav",
+    "audio_sha256": "8f2b475f14028f19bb04a4fecc61e3950818899ac72a04ecffdccd1808019765"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y0jiu0RNizU8",
+    "actual_angle_deg": 20,
+    "audio_path": "Y0jiu0RNizU8_right_020.wav",
+    "audio_sha256": "b01b52e787a617a6dd6f3a38a4240ca33fc31fdd2df8f963306e4fd97a14d496"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y0jiu0RNizU8",
+    "actual_angle_deg": 40,
+    "audio_path": "Y0jiu0RNizU8_right_040.wav",
+    "audio_sha256": "bcfdbcc46d2b1b8391b0fadd6ee0cce27961264ac831183a300392ce369aa1ed"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y0jiu0RNizU8",
+    "actual_angle_deg": 60,
+    "audio_path": "Y0jiu0RNizU8_right_060.wav",
+    "audio_sha256": "aaf04b6e0c6477a8aa4c5b1840b10ee5eb83a9fa3b5a1958c155582557df13fd"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y0jiu0RNizU8",
+    "actual_angle_deg": 80,
+    "audio_path": "Y0jiu0RNizU8_right_080.wav",
+    "audio_sha256": "e29b3e40b01cc6dd6efdad24ec29204e9a22dfb1ddc0b6f5fe2f92f6fd03afe7"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y0jiu0RNizU8",
+    "actual_angle_deg": 100,
+    "audio_path": "Y0jiu0RNizU8_right_100.wav",
+    "audio_sha256": "851f607c3675d790597e5361be218f7b11ada814910dbec4e04b19d10e55296b"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y0jiu0RNizU8",
+    "actual_angle_deg": 120,
+    "audio_path": "Y0jiu0RNizU8_right_120.wav",
+    "audio_sha256": "11dda1f0bc353e74e7726a7950e49be9da1181886e77fb2f7fdfb216eaaa28fc"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y0jiu0RNizU8",
+    "actual_angle_deg": 140,
+    "audio_path": "Y0jiu0RNizU8_right_140.wav",
+    "audio_sha256": "68279fdd4c727722c35e83c3b2b49eb20a955f1dbe164e31f4d433e576778ef8"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y0jiu0RNizU8",
+    "actual_angle_deg": 160,
+    "audio_path": "Y0jiu0RNizU8_right_160.wav",
+    "audio_sha256": "9b77e0e53926334db728641f1f12000ffece078c3f3dfdcf31df11a83d508258"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y0jiu0RNizU8",
+    "actual_angle_deg": 180,
+    "audio_path": "Y0jiu0RNizU8_right_180.wav",
+    "audio_sha256": "c60c049c77d17ebbe3084a848cebf4c3ca16f66010df03ac5b456872446c6ad8"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y3kaCL9Zu7NY",
+    "actual_angle_deg": 0,
+    "audio_path": "Y3kaCL9Zu7NY_right_000.wav",
+    "audio_sha256": "28d0d037da51666af8117ce465f16f63550f6b22c736c6da5dcc76cced19ca87"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y3kaCL9Zu7NY",
+    "actual_angle_deg": 20,
+    "audio_path": "Y3kaCL9Zu7NY_right_020.wav",
+    "audio_sha256": "2c8c7e81cdb5c2a94b646f89687b5a6b114715df42a62a130511e9f2e2bb4dc4"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y3kaCL9Zu7NY",
+    "actual_angle_deg": 40,
+    "audio_path": "Y3kaCL9Zu7NY_right_040.wav",
+    "audio_sha256": "957114322421da6d5b0f93941b9bcc5035eabfc250d7aa75a34393b4a6a27b82"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y3kaCL9Zu7NY",
+    "actual_angle_deg": 60,
+    "audio_path": "Y3kaCL9Zu7NY_right_060.wav",
+    "audio_sha256": "c4781edc0ccdf05aa40bcceff0e8bd1c6623ae82113f56913f1a4393f5236bb3"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y3kaCL9Zu7NY",
+    "actual_angle_deg": 80,
+    "audio_path": "Y3kaCL9Zu7NY_right_080.wav",
+    "audio_sha256": "f3b375cb1940ecaf0d99d5225b272e1c00d1b6904527d50ea63df7468c82dd3a"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y3kaCL9Zu7NY",
+    "actual_angle_deg": 100,
+    "audio_path": "Y3kaCL9Zu7NY_right_100.wav",
+    "audio_sha256": "20bcde968b6885ae4743058da62b3f62e58142519236bdc463e5869c93949084"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y3kaCL9Zu7NY",
+    "actual_angle_deg": 120,
+    "audio_path": "Y3kaCL9Zu7NY_right_120.wav",
+    "audio_sha256": "ca1d6e1b6ca25a6c7d41495df557b575b079914530cec8db8dfa6c3462be6258"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y3kaCL9Zu7NY",
+    "actual_angle_deg": 140,
+    "audio_path": "Y3kaCL9Zu7NY_right_140.wav",
+    "audio_sha256": "3cf656f77a88d490603e54fbf752cf4256adb3bd6a2f70993490b5a773faf103"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y3kaCL9Zu7NY",
+    "actual_angle_deg": 160,
+    "audio_path": "Y3kaCL9Zu7NY_right_160.wav",
+    "audio_sha256": "2f2683da47ca83f918ed55c09074d740da3649b1b84b80685817b40c897278e3"
+  },
+  {
+    "sound_type": "Violin, fiddle",
+    "clip_id": "Y3kaCL9Zu7NY",
+    "actual_angle_deg": 180,
+    "audio_path": "Y3kaCL9Zu7NY_right_180.wav",
+    "audio_sha256": "6f375bbc28821d84b544b96597f79a7c99f1d5cae3dddbb157ed1e6689e5141d"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y-sbrgNGuWXE",
+    "actual_angle_deg": 0,
+    "audio_path": "Y-sbrgNGuWXE_right_000.wav",
+    "audio_sha256": "9222914488add4d8b6cbbd38e561ebf42795fdb33fe57f10c74b657c55888a10"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y-sbrgNGuWXE",
+    "actual_angle_deg": 20,
+    "audio_path": "Y-sbrgNGuWXE_right_020.wav",
+    "audio_sha256": "90854f36f17b24e1cab1d069ac8a761e87b9aa55c8f4744b2ecf711bb9386419"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y-sbrgNGuWXE",
+    "actual_angle_deg": 40,
+    "audio_path": "Y-sbrgNGuWXE_right_040.wav",
+    "audio_sha256": "e9c4ba21d166c176350be9cfe3c8b5553cf0defb8548a181e2a51f69520ebbce"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y-sbrgNGuWXE",
+    "actual_angle_deg": 60,
+    "audio_path": "Y-sbrgNGuWXE_right_060.wav",
+    "audio_sha256": "eae4e0f79e20ef522726791312972fa1d214902527b30167dd674b616532941b"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y-sbrgNGuWXE",
+    "actual_angle_deg": 80,
+    "audio_path": "Y-sbrgNGuWXE_right_080.wav",
+    "audio_sha256": "397a4014f6da72e6f73e088e3f5858b691f5e2d36062025a8df8122ab243f0a7"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y-sbrgNGuWXE",
+    "actual_angle_deg": 100,
+    "audio_path": "Y-sbrgNGuWXE_right_100.wav",
+    "audio_sha256": "ab2c517895f061ccc589622de0430c27ea2df62d63762f55c521af5f9079398f"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y-sbrgNGuWXE",
+    "actual_angle_deg": 120,
+    "audio_path": "Y-sbrgNGuWXE_right_120.wav",
+    "audio_sha256": "01afb6d91d9ed929cc793f413191adaa0ae0385ba7f4262065888e1592d0b2a2"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y-sbrgNGuWXE",
+    "actual_angle_deg": 140,
+    "audio_path": "Y-sbrgNGuWXE_right_140.wav",
+    "audio_sha256": "2a65efd0e596de28b888b462c8e67a5467c966dd4b6c90d1870123e5496e37a5"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y-sbrgNGuWXE",
+    "actual_angle_deg": 160,
+    "audio_path": "Y-sbrgNGuWXE_right_160.wav",
+    "audio_sha256": "f01780a596e87bbde9725e623fae2eb172903ed279a3ce6b9218b00dd30fe4c9"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y-sbrgNGuWXE",
+    "actual_angle_deg": 180,
+    "audio_path": "Y-sbrgNGuWXE_right_180.wav",
+    "audio_sha256": "f06189b57f68148687bde251d931b0e6a1d8e10c96882e5ca5c1b5e595478070"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y0Rjyih3W0Is",
+    "actual_angle_deg": 0,
+    "audio_path": "Y0Rjyih3W0Is_right_000.wav",
+    "audio_sha256": "222c652ec6adda4e71773b84852cb0f4f64ab878128371c50eec87cb3e2d065b"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y0Rjyih3W0Is",
+    "actual_angle_deg": 20,
+    "audio_path": "Y0Rjyih3W0Is_right_020.wav",
+    "audio_sha256": "85385379ed7185483bcbb92d1d978dd95f57686f1bfa12f0df25277b3ccdc29e"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y0Rjyih3W0Is",
+    "actual_angle_deg": 40,
+    "audio_path": "Y0Rjyih3W0Is_right_040.wav",
+    "audio_sha256": "17d49843f024d5ba90162b13d886be889a323c109ad839a4859c3eb282356e80"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y0Rjyih3W0Is",
+    "actual_angle_deg": 60,
+    "audio_path": "Y0Rjyih3W0Is_right_060.wav",
+    "audio_sha256": "f866ec723d66c1a28836311709b94f3139cd77093ba56120bcd06638225af41f"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y0Rjyih3W0Is",
+    "actual_angle_deg": 80,
+    "audio_path": "Y0Rjyih3W0Is_right_080.wav",
+    "audio_sha256": "274e1287ae076111591fe7458b37203d72874e14b62d84a316b36fee1db42c56"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y0Rjyih3W0Is",
+    "actual_angle_deg": 100,
+    "audio_path": "Y0Rjyih3W0Is_right_100.wav",
+    "audio_sha256": "749e0a0ae93aad1d1dad07bf8c28fe884b6dc7cd40b839a026c2ed89fbc9d174"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y0Rjyih3W0Is",
+    "actual_angle_deg": 120,
+    "audio_path": "Y0Rjyih3W0Is_right_120.wav",
+    "audio_sha256": "edc6aa60b6bf35346d16cfe9d3662949ecc418a9ca27b75492fedf2b0027d40b"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y0Rjyih3W0Is",
+    "actual_angle_deg": 140,
+    "audio_path": "Y0Rjyih3W0Is_right_140.wav",
+    "audio_sha256": "43228500e689ef79c0de30fab53379beeed060b33195d68f7fa281035ee294e1"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y0Rjyih3W0Is",
+    "actual_angle_deg": 160,
+    "audio_path": "Y0Rjyih3W0Is_right_160.wav",
+    "audio_sha256": "b603008eade2a4a118311322044e770f6f547e84e1ff8f8bf2880e440edbf572"
+  },
+  {
+    "sound_type": "Flute",
+    "clip_id": "Y0Rjyih3W0Is",
+    "actual_angle_deg": 180,
+    "audio_path": "Y0Rjyih3W0Is_right_180.wav",
+    "audio_sha256": "26c32fc976a518e9e7d18cdf554fb6858de0c43495927e40447b73b903e4f288"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Yc1VzrBamRlY",
+    "actual_angle_deg": 0,
+    "audio_path": "Yc1VzrBamRlY_right_000.wav",
+    "audio_sha256": "a94e53b13c04b3cf72d448feab796ae512a54b1d718fb90f14e0f10a8ced3004"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Yc1VzrBamRlY",
+    "actual_angle_deg": 20,
+    "audio_path": "Yc1VzrBamRlY_right_020.wav",
+    "audio_sha256": "00052b89996d4ca69029e34326f821315ec223abf71f56e81a26dc4f8f1ee21d"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Yc1VzrBamRlY",
+    "actual_angle_deg": 40,
+    "audio_path": "Yc1VzrBamRlY_right_040.wav",
+    "audio_sha256": "573d492637ebad2e4d547be2029e2609252d7b02e4b8cbda6419b917cd133ee4"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Yc1VzrBamRlY",
+    "actual_angle_deg": 60,
+    "audio_path": "Yc1VzrBamRlY_right_060.wav",
+    "audio_sha256": "86d048fda66a8837211fcd12cf1ee23ec62dab40668041e278cd3213b295c33f"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Yc1VzrBamRlY",
+    "actual_angle_deg": 80,
+    "audio_path": "Yc1VzrBamRlY_right_080.wav",
+    "audio_sha256": "a69a8da103915bbee3a7677f7cdea48fad080c0451de51e00d91669bba363ae1"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Yc1VzrBamRlY",
+    "actual_angle_deg": 100,
+    "audio_path": "Yc1VzrBamRlY_right_100.wav",
+    "audio_sha256": "61a33a90128ca6bd3af3d8789d711fb33789bb9bdb57a36aed5ed061fbc593dc"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Yc1VzrBamRlY",
+    "actual_angle_deg": 120,
+    "audio_path": "Yc1VzrBamRlY_right_120.wav",
+    "audio_sha256": "6a955b4bf725e4fdf0c9fd0c1ad52e579762f91007b9098db455fd73def527d8"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Yc1VzrBamRlY",
+    "actual_angle_deg": 140,
+    "audio_path": "Yc1VzrBamRlY_right_140.wav",
+    "audio_sha256": "7b270b058aeab7de1b9c7efa86d25e0da238094db3b47d433bc910d0868a3ebe"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Yc1VzrBamRlY",
+    "actual_angle_deg": 160,
+    "audio_path": "Yc1VzrBamRlY_right_160.wav",
+    "audio_sha256": "e80966a6aafef9ea66045fce085c6f21735b2c461884f9c3db783e412b984059"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Yc1VzrBamRlY",
+    "actual_angle_deg": 180,
+    "audio_path": "Yc1VzrBamRlY_right_180.wav",
+    "audio_sha256": "abd4aa72509216d4b580d0ccb77890816ba64b04c32908db769b6e92d75ca119"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Y1sBp9KhJbp4",
+    "actual_angle_deg": 0,
+    "audio_path": "Y1sBp9KhJbp4_right_000.wav",
+    "audio_sha256": "59129131cfc3353bdb4a90a2250aaae9724a26ca608f844e946350e0c984beca"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Y1sBp9KhJbp4",
+    "actual_angle_deg": 20,
+    "audio_path": "Y1sBp9KhJbp4_right_020.wav",
+    "audio_sha256": "4b21bebe11a6e7936ab4e2a3405aa5d65f40bc0bda20922779d4a78e9007a499"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Y1sBp9KhJbp4",
+    "actual_angle_deg": 40,
+    "audio_path": "Y1sBp9KhJbp4_right_040.wav",
+    "audio_sha256": "8ab3ad3f9df283a27165b2a7860edd7e806d5ea2d2e2065f0bc85bca8203823f"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Y1sBp9KhJbp4",
+    "actual_angle_deg": 60,
+    "audio_path": "Y1sBp9KhJbp4_right_060.wav",
+    "audio_sha256": "b73743bdab4e31599988c2b9cc37fa545835583efeb195f6cab6ab4f9e61cb6a"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Y1sBp9KhJbp4",
+    "actual_angle_deg": 80,
+    "audio_path": "Y1sBp9KhJbp4_right_080.wav",
+    "audio_sha256": "85f7848121dd98cb428078aedd50e5c099e202ff5a8b6120dba1c6f73cdce5af"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Y1sBp9KhJbp4",
+    "actual_angle_deg": 100,
+    "audio_path": "Y1sBp9KhJbp4_right_100.wav",
+    "audio_sha256": "3a0d3f8a6b2665960657684bba1a770f7cd78226d814e5848c163c6daaf02e01"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Y1sBp9KhJbp4",
+    "actual_angle_deg": 120,
+    "audio_path": "Y1sBp9KhJbp4_right_120.wav",
+    "audio_sha256": "8dff3c6ace17290851e1df4b9bacc199013f5085aab533831724d457e01faeb8"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Y1sBp9KhJbp4",
+    "actual_angle_deg": 140,
+    "audio_path": "Y1sBp9KhJbp4_right_140.wav",
+    "audio_sha256": "830301babd7009cc0b34df7381fbdc7cab6f09101878f77f5c5b7c4f05bc7944"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Y1sBp9KhJbp4",
+    "actual_angle_deg": 160,
+    "audio_path": "Y1sBp9KhJbp4_right_160.wav",
+    "audio_sha256": "6657e180ae59325aa2711c7c8fc3e9c3d92716e46813dc8dca181d11adcf36a7"
+  },
+  {
+    "sound_type": "Drum",
+    "clip_id": "Y1sBp9KhJbp4",
+    "actual_angle_deg": 180,
+    "audio_path": "Y1sBp9KhJbp4_right_180.wav",
+    "audio_sha256": "d67713a9374d9ce638e0ea817780dd3090face089591913d9475289a84ebe5f4"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y2uIQLhORRns",
+    "actual_angle_deg": 0,
+    "audio_path": "Y2uIQLhORRns_right_000.wav",
+    "audio_sha256": "a62a37b838bd7cbb2a1f249968769a7277cc7cb2393ee0a6461553027607531c"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y2uIQLhORRns",
+    "actual_angle_deg": 20,
+    "audio_path": "Y2uIQLhORRns_right_020.wav",
+    "audio_sha256": "f4db64555380fc48b644103eacb558541f268bccbcc831241e2a6b058e80fffd"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y2uIQLhORRns",
+    "actual_angle_deg": 40,
+    "audio_path": "Y2uIQLhORRns_right_040.wav",
+    "audio_sha256": "4b68deed5a922fe2313d41cd605961d37d42ca4604e7fd65dca21bda86cc24ff"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y2uIQLhORRns",
+    "actual_angle_deg": 60,
+    "audio_path": "Y2uIQLhORRns_right_060.wav",
+    "audio_sha256": "aac9bfc9620242ca45ef16c6bf2756c963f8cc6b5631dfb0327b325bed5d65a3"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y2uIQLhORRns",
+    "actual_angle_deg": 80,
+    "audio_path": "Y2uIQLhORRns_right_080.wav",
+    "audio_sha256": "93069c3fe2d571c2b1a5942313d57d17cfd32e18832fd89d4e02a35ff50de3e6"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y2uIQLhORRns",
+    "actual_angle_deg": 100,
+    "audio_path": "Y2uIQLhORRns_right_100.wav",
+    "audio_sha256": "54436beef2337f054e1dc6fd44e257211f3fbcdc45032a7c1ff3b7c2405e8621"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y2uIQLhORRns",
+    "actual_angle_deg": 120,
+    "audio_path": "Y2uIQLhORRns_right_120.wav",
+    "audio_sha256": "ce28255b705586aa36705c5c684176afdf0de19ebe1a4155a052c27c3e28c14d"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y2uIQLhORRns",
+    "actual_angle_deg": 140,
+    "audio_path": "Y2uIQLhORRns_right_140.wav",
+    "audio_sha256": "3fbe98152892cfcb490b8800850982d5afbf352abcb98483be87917ccfed2515"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y2uIQLhORRns",
+    "actual_angle_deg": 160,
+    "audio_path": "Y2uIQLhORRns_right_160.wav",
+    "audio_sha256": "0d0365ec0f6f5d8edd10f14c48c7b5f5aeb747e2dcab71fe9d5bf321a9cb14fc"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y2uIQLhORRns",
+    "actual_angle_deg": 180,
+    "audio_path": "Y2uIQLhORRns_right_180.wav",
+    "audio_sha256": "e2d02a85a09559f62244b28a67c3f58cca5dff94e4d0b17739951059d6879993"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y4kq5i-xUqaM",
+    "actual_angle_deg": 0,
+    "audio_path": "Y4kq5i-xUqaM_right_000.wav",
+    "audio_sha256": "daf3567812de31fb11f5e1ae0e4bc9d0694565737b058a60627782c5a31e366b"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y4kq5i-xUqaM",
+    "actual_angle_deg": 20,
+    "audio_path": "Y4kq5i-xUqaM_right_020.wav",
+    "audio_sha256": "657f75a352c3e1cc3b35552a7325ef56015edae33a55eb6f22f3229c3ed2f2c9"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y4kq5i-xUqaM",
+    "actual_angle_deg": 40,
+    "audio_path": "Y4kq5i-xUqaM_right_040.wav",
+    "audio_sha256": "83c2bdc5905c7e005a9596c5eccaf0715c843b77cd115188ec3e6246503c88b9"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y4kq5i-xUqaM",
+    "actual_angle_deg": 60,
+    "audio_path": "Y4kq5i-xUqaM_right_060.wav",
+    "audio_sha256": "2fa12ccb8ec6e0dffdad94ef059b5d1ee1138e211ef2ff76ba946f93aabc3590"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y4kq5i-xUqaM",
+    "actual_angle_deg": 80,
+    "audio_path": "Y4kq5i-xUqaM_right_080.wav",
+    "audio_sha256": "84e5dd3b5403058e2657a17c0ffa52512a121318e4d0d055b8834b7ee9e33555"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y4kq5i-xUqaM",
+    "actual_angle_deg": 100,
+    "audio_path": "Y4kq5i-xUqaM_right_100.wav",
+    "audio_sha256": "c59845572f6ef7cd8583836a359f5acb41987772a5f39b5c6e82dd9c0bf3deae"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y4kq5i-xUqaM",
+    "actual_angle_deg": 120,
+    "audio_path": "Y4kq5i-xUqaM_right_120.wav",
+    "audio_sha256": "ce3818ecec2055fa085776fc5ce8bbe25ecd4534229a7b8acf15b102ce0342a2"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y4kq5i-xUqaM",
+    "actual_angle_deg": 140,
+    "audio_path": "Y4kq5i-xUqaM_right_140.wav",
+    "audio_sha256": "6679bffd1228e7145433f7038adc0e7acb50f374faae192ffd25a79b981ece92"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y4kq5i-xUqaM",
+    "actual_angle_deg": 160,
+    "audio_path": "Y4kq5i-xUqaM_right_160.wav",
+    "audio_sha256": "696a33324d8e9133e1035df99f9976087a971c1b8d77b98149bdf5697d1b13df"
+  },
+  {
+    "sound_type": "Rain",
+    "clip_id": "Y4kq5i-xUqaM",
+    "actual_angle_deg": 180,
+    "audio_path": "Y4kq5i-xUqaM_right_180.wav",
+    "audio_sha256": "475de03e5942011aba24e1c9238cc891e2146710b5f71c4c1c5b743f3763e959"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y17CpJxlwzNg",
+    "actual_angle_deg": 0,
+    "audio_path": "Y17CpJxlwzNg_right_000.wav",
+    "audio_sha256": "cdd2e38231eb0ef4c6b17ae8e4d78f7cc913e3d7d5abd83942ea77ad9adf7790"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y17CpJxlwzNg",
+    "actual_angle_deg": 20,
+    "audio_path": "Y17CpJxlwzNg_right_020.wav",
+    "audio_sha256": "f265cc1face2c7c3e1de98341be1395f89da2dd3e61bad60ca951dad895b9683"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y17CpJxlwzNg",
+    "actual_angle_deg": 40,
+    "audio_path": "Y17CpJxlwzNg_right_040.wav",
+    "audio_sha256": "1bc25fb2db24eea2b68abffd984d49de4a8a82c9a99e36dae338576bc091b633"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y17CpJxlwzNg",
+    "actual_angle_deg": 60,
+    "audio_path": "Y17CpJxlwzNg_right_060.wav",
+    "audio_sha256": "24ba3099c1b03e1878f7630c0d78db9e239920093382ab64bb1f367283277cc9"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y17CpJxlwzNg",
+    "actual_angle_deg": 80,
+    "audio_path": "Y17CpJxlwzNg_right_080.wav",
+    "audio_sha256": "6e659dab2db36d5d187b5cc0cb71db5ac87f47a49fa269aa43b8522c6b7c36ab"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y17CpJxlwzNg",
+    "actual_angle_deg": 100,
+    "audio_path": "Y17CpJxlwzNg_right_100.wav",
+    "audio_sha256": "97b8b07d50f65a8ecf32d93a00a4575086223c4d5d2e5debf51bbf721b4f3b2e"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y17CpJxlwzNg",
+    "actual_angle_deg": 120,
+    "audio_path": "Y17CpJxlwzNg_right_120.wav",
+    "audio_sha256": "183f65b522b7a26e2199e222de112601f2dab68bec23f729452e8c5e5b0b78b4"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y17CpJxlwzNg",
+    "actual_angle_deg": 140,
+    "audio_path": "Y17CpJxlwzNg_right_140.wav",
+    "audio_sha256": "1d9ec941dbc59a1244e55fda3070950aa18940d324f0c9d176e3a4c47230bda2"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y17CpJxlwzNg",
+    "actual_angle_deg": 160,
+    "audio_path": "Y17CpJxlwzNg_right_160.wav",
+    "audio_sha256": "605000852583f615dd145eb55fabcd84c06f658053c08cb2253797789de0d91d"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y17CpJxlwzNg",
+    "actual_angle_deg": 180,
+    "audio_path": "Y17CpJxlwzNg_right_180.wav",
+    "audio_sha256": "d7bb16a2d1220158daaf2e9e66086917fe27a7a654c02e6e8801e3f246b2c718"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y1OFOElP7bqc",
+    "actual_angle_deg": 0,
+    "audio_path": "Y1OFOElP7bqc_right_000.wav",
+    "audio_sha256": "58538f5ed8f72f113aca0c76ace6e8d9be3dcac844e2afd41ddd98426a19cae6"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y1OFOElP7bqc",
+    "actual_angle_deg": 20,
+    "audio_path": "Y1OFOElP7bqc_right_020.wav",
+    "audio_sha256": "8072419244fed82cbb80a6fd15cd99382a2b8f58d31612e8fb0df163eeabddd7"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y1OFOElP7bqc",
+    "actual_angle_deg": 40,
+    "audio_path": "Y1OFOElP7bqc_right_040.wav",
+    "audio_sha256": "4a1e100e534cef35240377e5a2dafe428c65789da04ab9f27d0bfbed779fbb76"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y1OFOElP7bqc",
+    "actual_angle_deg": 60,
+    "audio_path": "Y1OFOElP7bqc_right_060.wav",
+    "audio_sha256": "68aba5cf52ece946badc33855dd20886b1da2460cd901729d380fa6d76135da1"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y1OFOElP7bqc",
+    "actual_angle_deg": 80,
+    "audio_path": "Y1OFOElP7bqc_right_080.wav",
+    "audio_sha256": "c51508157e71855d1094e004947af8547e4b480590a710f97e9c60dba023eaed"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y1OFOElP7bqc",
+    "actual_angle_deg": 100,
+    "audio_path": "Y1OFOElP7bqc_right_100.wav",
+    "audio_sha256": "27bcb726894ee16e33d989b3cc5025487ed153a9806c0ecb8719a8c7c3c9b3ff"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y1OFOElP7bqc",
+    "actual_angle_deg": 120,
+    "audio_path": "Y1OFOElP7bqc_right_120.wav",
+    "audio_sha256": "11763cddd9c8f582bf3c2e17715bf626f702fadf0571880bb5c6d90d8cbe8e95"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y1OFOElP7bqc",
+    "actual_angle_deg": 140,
+    "audio_path": "Y1OFOElP7bqc_right_140.wav",
+    "audio_sha256": "fec9a7e117cd6c916a58cfdc725793e762bc0e0acabcdf720b61d26b6fd64846"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y1OFOElP7bqc",
+    "actual_angle_deg": 160,
+    "audio_path": "Y1OFOElP7bqc_right_160.wav",
+    "audio_sha256": "7831e6200b556464d5de6c37e430e1f9176fd4af814858a2ec5494511ead2acc"
+  },
+  {
+    "sound_type": "Stream",
+    "clip_id": "Y1OFOElP7bqc",
+    "actual_angle_deg": 180,
+    "audio_path": "Y1OFOElP7bqc_right_180.wav",
+    "audio_sha256": "9bd00b2f5b5c4718a5823f12b639417d533408b3dc0d86bb15d32fa8fb30482d"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y-qxw8nbLj_0",
+    "actual_angle_deg": 0,
+    "audio_path": "Y-qxw8nbLj_0_right_000.wav",
+    "audio_sha256": "e4a77cb6b15010a57b134519d513f0bb6e59245659076e71c68e9fddef556979"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y-qxw8nbLj_0",
+    "actual_angle_deg": 20,
+    "audio_path": "Y-qxw8nbLj_0_right_020.wav",
+    "audio_sha256": "1d371522174912b1b2923949b34674991a111c24753489a33c8157a4b1f73346"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y-qxw8nbLj_0",
+    "actual_angle_deg": 40,
+    "audio_path": "Y-qxw8nbLj_0_right_040.wav",
+    "audio_sha256": "9caf656075903c56f0b9eaef97d93c5d2e2569b4a55eada046c2d6f5b3479d8b"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y-qxw8nbLj_0",
+    "actual_angle_deg": 60,
+    "audio_path": "Y-qxw8nbLj_0_right_060.wav",
+    "audio_sha256": "93bdd286b506358fa14fb37c6fec108cf5f01cd63dcd37cf4c0fb806ecdac205"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y-qxw8nbLj_0",
+    "actual_angle_deg": 80,
+    "audio_path": "Y-qxw8nbLj_0_right_080.wav",
+    "audio_sha256": "d8c785dc95f656dc0315ed4da06f1201bc09555bd88b8bac715c8b362877864f"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y-qxw8nbLj_0",
+    "actual_angle_deg": 100,
+    "audio_path": "Y-qxw8nbLj_0_right_100.wav",
+    "audio_sha256": "f11afa3ff39c0eefab43c76cc2d5c8e7661c3f64571a5bba10c90a149bd4ee8c"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y-qxw8nbLj_0",
+    "actual_angle_deg": 120,
+    "audio_path": "Y-qxw8nbLj_0_right_120.wav",
+    "audio_sha256": "b6155c5e124cf4f253c38f3bd12546aa9f0f27663d8d9f392840164f769f7b7a"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y-qxw8nbLj_0",
+    "actual_angle_deg": 140,
+    "audio_path": "Y-qxw8nbLj_0_right_140.wav",
+    "audio_sha256": "6f712debb18aba3791213a6ece1495d7c53ad60c6b75e5ca28fc69ab4d8a55f3"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y-qxw8nbLj_0",
+    "actual_angle_deg": 160,
+    "audio_path": "Y-qxw8nbLj_0_right_160.wav",
+    "audio_sha256": "154a79dabe78bf9ee02bc9a54327655be22f1330ecac5714f261c55269157dea"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y-qxw8nbLj_0",
+    "actual_angle_deg": 180,
+    "audio_path": "Y-qxw8nbLj_0_right_180.wav",
+    "audio_sha256": "088c2da7557ebb0315de07c08d028b962d63f8979457dda5a9a1d12e758714a9"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y0Y8TTBlRKkQ",
+    "actual_angle_deg": 0,
+    "audio_path": "Y0Y8TTBlRKkQ_right_000.wav",
+    "audio_sha256": "d94dfa0fc4a8bdb53d810f5b4ce63dd77e57555f149850cc0aa60271316c942c"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y0Y8TTBlRKkQ",
+    "actual_angle_deg": 20,
+    "audio_path": "Y0Y8TTBlRKkQ_right_020.wav",
+    "audio_sha256": "d361665c4de96f1efa175349dabd1817b1f8d9f6c4f871f9076156707afd96a1"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y0Y8TTBlRKkQ",
+    "actual_angle_deg": 40,
+    "audio_path": "Y0Y8TTBlRKkQ_right_040.wav",
+    "audio_sha256": "8a594862ac49f3773f5ebe4223fdb7beb83790c3d068acf211d46415beacbef5"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y0Y8TTBlRKkQ",
+    "actual_angle_deg": 60,
+    "audio_path": "Y0Y8TTBlRKkQ_right_060.wav",
+    "audio_sha256": "f9a7699784b5f33d6b9336e3ce21f401660a4d16cc17d3f34f31dac75b86691d"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y0Y8TTBlRKkQ",
+    "actual_angle_deg": 80,
+    "audio_path": "Y0Y8TTBlRKkQ_right_080.wav",
+    "audio_sha256": "874b3b4f77059492b45ae375d13a5d8a1d5b56ea06a88580183a65ded3e74118"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y0Y8TTBlRKkQ",
+    "actual_angle_deg": 100,
+    "audio_path": "Y0Y8TTBlRKkQ_right_100.wav",
+    "audio_sha256": "eaabfa528edf3a4054d001e9fddaa18bba28b4f70bad6def919ffe5ddba1eba7"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y0Y8TTBlRKkQ",
+    "actual_angle_deg": 120,
+    "audio_path": "Y0Y8TTBlRKkQ_right_120.wav",
+    "audio_sha256": "f797b2d9834ce2f807560348e60a5686ffe5716224176b33a7c953632eea2f03"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y0Y8TTBlRKkQ",
+    "actual_angle_deg": 140,
+    "audio_path": "Y0Y8TTBlRKkQ_right_140.wav",
+    "audio_sha256": "bad40751fdce292f3cdb15b5b78e9b7782b4631c3256621e4eeab209212a0d10"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y0Y8TTBlRKkQ",
+    "actual_angle_deg": 160,
+    "audio_path": "Y0Y8TTBlRKkQ_right_160.wav",
+    "audio_sha256": "e7328469e8637b606e9702c29aab50e849424a6c4625d481b4eccd556de0fc94"
+  },
+  {
+    "sound_type": "Waterfall",
+    "clip_id": "Y0Y8TTBlRKkQ",
+    "actual_angle_deg": 180,
+    "audio_path": "Y0Y8TTBlRKkQ_right_180.wav",
+    "audio_sha256": "37ba88cb226d06f386c667785198b2b9286f513727427c2d01f9b7209e8db691"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-S1mCXpSsvc",
+    "actual_angle_deg": 0,
+    "audio_path": "Y-S1mCXpSsvc_right_000.wav",
+    "audio_sha256": "445bf1e38957aefe31a53b9ed432f36382e01dd1cde449cc81bbc334c32e4290"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-S1mCXpSsvc",
+    "actual_angle_deg": 20,
+    "audio_path": "Y-S1mCXpSsvc_right_020.wav",
+    "audio_sha256": "1a33d2aeca5f1c65ce05519c5d72ce0a05056e45dfdf62ec42056ec077040eb9"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-S1mCXpSsvc",
+    "actual_angle_deg": 40,
+    "audio_path": "Y-S1mCXpSsvc_right_040.wav",
+    "audio_sha256": "63bf18062bc46749edb9045f12f9970dfd4b0013eaecb7b8d62f2fc470b49287"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-S1mCXpSsvc",
+    "actual_angle_deg": 60,
+    "audio_path": "Y-S1mCXpSsvc_right_060.wav",
+    "audio_sha256": "281f6b41dddaad96d6f1a9ef8af9a8fa81d433f98905fc85396073d37a0f38c0"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-S1mCXpSsvc",
+    "actual_angle_deg": 80,
+    "audio_path": "Y-S1mCXpSsvc_right_080.wav",
+    "audio_sha256": "56f6cea03786275bd2b6642e1fd23fe8989bf605b0072a23ba9469b1a26e9bb8"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-S1mCXpSsvc",
+    "actual_angle_deg": 100,
+    "audio_path": "Y-S1mCXpSsvc_right_100.wav",
+    "audio_sha256": "142342dcbf4e10a82dd6df1e6941d8eef27b19ef63ddf9b95d9adf080fe10c05"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-S1mCXpSsvc",
+    "actual_angle_deg": 120,
+    "audio_path": "Y-S1mCXpSsvc_right_120.wav",
+    "audio_sha256": "d811faabd1a399662d79760f86c2e59d2b124a14cbed4c1bfe29debae680afdd"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-S1mCXpSsvc",
+    "actual_angle_deg": 140,
+    "audio_path": "Y-S1mCXpSsvc_right_140.wav",
+    "audio_sha256": "ed74f2e7720516d653896d92ae6d2c3d6d7b2faabeacba0d323dcc818ea4df58"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-S1mCXpSsvc",
+    "actual_angle_deg": 160,
+    "audio_path": "Y-S1mCXpSsvc_right_160.wav",
+    "audio_sha256": "56a3f1eaefee158bc06c2119bc421c928b145ddb2fd3d185aa9f791159163309"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-S1mCXpSsvc",
+    "actual_angle_deg": 180,
+    "audio_path": "Y-S1mCXpSsvc_right_180.wav",
+    "audio_sha256": "d1a3244e3e52bdb6ca040936fa0596c887c2984c6906a2c1374f033aa31f6d00"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-ji1W2uf7iM",
+    "actual_angle_deg": 0,
+    "audio_path": "Y-ji1W2uf7iM_right_000.wav",
+    "audio_sha256": "85e9ce42c5e620fe744879dc27be5b483597d423c13be74b055cdf17e1b8db9b"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-ji1W2uf7iM",
+    "actual_angle_deg": 20,
+    "audio_path": "Y-ji1W2uf7iM_right_020.wav",
+    "audio_sha256": "37374f64603200158ad806cd246fc9fc8f6d7204a7a4b79afc8cd8c1ef78d1b7"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-ji1W2uf7iM",
+    "actual_angle_deg": 40,
+    "audio_path": "Y-ji1W2uf7iM_right_040.wav",
+    "audio_sha256": "37491cf27040f03336c721cdd33b8ffa9ea92b16676d999e61d5513ee2c0d83c"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-ji1W2uf7iM",
+    "actual_angle_deg": 60,
+    "audio_path": "Y-ji1W2uf7iM_right_060.wav",
+    "audio_sha256": "f87055348ff6abc938496125a6ab9d844413dadbab024882890dde01ca9c9c89"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-ji1W2uf7iM",
+    "actual_angle_deg": 80,
+    "audio_path": "Y-ji1W2uf7iM_right_080.wav",
+    "audio_sha256": "9f7fcf5295d9579d5a1ca869a51d9f788c5874b3bc14dab9343abb2dc3738671"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-ji1W2uf7iM",
+    "actual_angle_deg": 100,
+    "audio_path": "Y-ji1W2uf7iM_right_100.wav",
+    "audio_sha256": "22035ec0749a4ae80038ee419b17fac23f60cd049330d8f56f7d004037f7d83f"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-ji1W2uf7iM",
+    "actual_angle_deg": 120,
+    "audio_path": "Y-ji1W2uf7iM_right_120.wav",
+    "audio_sha256": "37b3163a4367eac9f009120fe1f0af3c65a6a5853d3863694847e22731a9d840"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-ji1W2uf7iM",
+    "actual_angle_deg": 140,
+    "audio_path": "Y-ji1W2uf7iM_right_140.wav",
+    "audio_sha256": "89d61beac65db307e3253155be88d2ddb952076104aa79b54155cb29224e9bec"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-ji1W2uf7iM",
+    "actual_angle_deg": 160,
+    "audio_path": "Y-ji1W2uf7iM_right_160.wav",
+    "audio_sha256": "b410dfa5317729a1afed18e6b13b74354cee3276fa0e26bef72b63c1cc2b8a06"
+  },
+  {
+    "sound_type": "Engine",
+    "clip_id": "Y-ji1W2uf7iM",
+    "actual_angle_deg": 180,
+    "audio_path": "Y-ji1W2uf7iM_right_180.wav",
+    "audio_sha256": "67c9d8a8924bfe145e72b0f9f36a83604c89e26651fb5333cf52b578ec1d4f05"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Y3AwevAQzwcs",
+    "actual_angle_deg": 0,
+    "audio_path": "Y3AwevAQzwcs_right_000.wav",
+    "audio_sha256": "cac0ac8b8fd7903b61bd6afbb253c69778e358ca2067ce92d273d0f9958aa8fc"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Y3AwevAQzwcs",
+    "actual_angle_deg": 20,
+    "audio_path": "Y3AwevAQzwcs_right_020.wav",
+    "audio_sha256": "df4115ef4fac5ee3cb720a6adbc64dce19a36c855f1fdac7af85c23410c72ecb"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Y3AwevAQzwcs",
+    "actual_angle_deg": 40,
+    "audio_path": "Y3AwevAQzwcs_right_040.wav",
+    "audio_sha256": "e7c2384f435f7eadb5aebeb4078542c4f0d6b88567b281b567082bbe989008ed"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Y3AwevAQzwcs",
+    "actual_angle_deg": 60,
+    "audio_path": "Y3AwevAQzwcs_right_060.wav",
+    "audio_sha256": "610269deb11405461fad9807e84593c3d280784cd477328dcc7dc0544a3abce1"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Y3AwevAQzwcs",
+    "actual_angle_deg": 80,
+    "audio_path": "Y3AwevAQzwcs_right_080.wav",
+    "audio_sha256": "0bd903898ec683eb11ff8d7b12da095ecf6543e9eaffb5f3ad72c8161249d98b"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Y3AwevAQzwcs",
+    "actual_angle_deg": 100,
+    "audio_path": "Y3AwevAQzwcs_right_100.wav",
+    "audio_sha256": "fd26ee3a7f75db006059d6c5c7eeb6054c23128bb85a1e33e9116b864ed329fc"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Y3AwevAQzwcs",
+    "actual_angle_deg": 120,
+    "audio_path": "Y3AwevAQzwcs_right_120.wav",
+    "audio_sha256": "c2a88836ceec5a3230975ecf184f65788074f9348acbe8088c4c937e186f8f2f"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Y3AwevAQzwcs",
+    "actual_angle_deg": 140,
+    "audio_path": "Y3AwevAQzwcs_right_140.wav",
+    "audio_sha256": "7e700f7c91fe9491acfb43a45dfe27948859948befcd43151fdc495b7b4f98f4"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Y3AwevAQzwcs",
+    "actual_angle_deg": 160,
+    "audio_path": "Y3AwevAQzwcs_right_160.wav",
+    "audio_sha256": "6068f3e44b0a70fe4a1c31c36f4ea3dbc47f8f06448c69fb8ac47f0360477b2d"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Y3AwevAQzwcs",
+    "actual_angle_deg": 180,
+    "audio_path": "Y3AwevAQzwcs_right_180.wav",
+    "audio_sha256": "0783c9f54170b4b3874df89913348dd336ba3fdb94c3d814289121b48d6b21b3"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Yk1aqrzHl3qI",
+    "actual_angle_deg": 0,
+    "audio_path": "Yk1aqrzHl3qI_right_000.wav",
+    "audio_sha256": "3a47794f3d5767598515268e4ddeb1e402e36bd7bc452bee88cdd5b748bbb8e2"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Yk1aqrzHl3qI",
+    "actual_angle_deg": 20,
+    "audio_path": "Yk1aqrzHl3qI_right_020.wav",
+    "audio_sha256": "4d329109dc898ee5e7c9ed45eb319164f941678ac0ca137b7407ad7664b4b060"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Yk1aqrzHl3qI",
+    "actual_angle_deg": 40,
+    "audio_path": "Yk1aqrzHl3qI_right_040.wav",
+    "audio_sha256": "2cb9143274778bdd3bd991504fbe4e99b9f2296aece3205f1f61fc7844541ba3"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Yk1aqrzHl3qI",
+    "actual_angle_deg": 60,
+    "audio_path": "Yk1aqrzHl3qI_right_060.wav",
+    "audio_sha256": "9a5e25d63b5e356d47aaf18bdc1c5fd18e387536e67d1b0f246e66d3c91db7b8"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Yk1aqrzHl3qI",
+    "actual_angle_deg": 80,
+    "audio_path": "Yk1aqrzHl3qI_right_080.wav",
+    "audio_sha256": "cda32781d438bf40fe9edb46de77ca7142c5bc52721aae1d81e9db354ee55cef"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Yk1aqrzHl3qI",
+    "actual_angle_deg": 100,
+    "audio_path": "Yk1aqrzHl3qI_right_100.wav",
+    "audio_sha256": "075032824671fa2e0a55bbc389f180ed48d7322e7015dd5da167dec848b470d8"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Yk1aqrzHl3qI",
+    "actual_angle_deg": 120,
+    "audio_path": "Yk1aqrzHl3qI_right_120.wav",
+    "audio_sha256": "7b00f6f27649d2cdbcc824a0ba665d306b19e03d9f88986de9eac02caba774ce"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Yk1aqrzHl3qI",
+    "actual_angle_deg": 140,
+    "audio_path": "Yk1aqrzHl3qI_right_140.wav",
+    "audio_sha256": "4999c8909b2c8b81deb75eabc36082963b501627381d3ed2eb2f6bb812a4af7b"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Yk1aqrzHl3qI",
+    "actual_angle_deg": 160,
+    "audio_path": "Yk1aqrzHl3qI_right_160.wav",
+    "audio_sha256": "42cf3c27eb5e3bf32cd65e4b6b4537536e7dec2c5b7cc71e341482760c20567c"
+  },
+  {
+    "sound_type": "Meow",
+    "clip_id": "Yk1aqrzHl3qI",
+    "actual_angle_deg": 180,
+    "audio_path": "Yk1aqrzHl3qI_right_180.wav",
+    "audio_sha256": "aefc2a402f8ad287fdd0f971015903009543230e76ed14d323e0e30660dbfc64"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "Y5GFPIlxS67k",
+    "actual_angle_deg": 0,
+    "audio_path": "Y5GFPIlxS67k_right_000.wav",
+    "audio_sha256": "447c2bc567efe9057303d88812a920f75a4432ebf009b10f3495e5868f7cf585"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "Y5GFPIlxS67k",
+    "actual_angle_deg": 20,
+    "audio_path": "Y5GFPIlxS67k_right_020.wav",
+    "audio_sha256": "6310726e76b398565ce0d93f446a840030afd67211c6951e7cf333c16f93f11a"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "Y5GFPIlxS67k",
+    "actual_angle_deg": 40,
+    "audio_path": "Y5GFPIlxS67k_right_040.wav",
+    "audio_sha256": "5af64bc992cef9262cad9f14525291083090e2c095a0a88e2702eb8656a31d14"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "Y5GFPIlxS67k",
+    "actual_angle_deg": 60,
+    "audio_path": "Y5GFPIlxS67k_right_060.wav",
+    "audio_sha256": "176ab9cc505c858c8107fbd77fde7ba428756a910411a689d704f073d6cadd1b"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "Y5GFPIlxS67k",
+    "actual_angle_deg": 80,
+    "audio_path": "Y5GFPIlxS67k_right_080.wav",
+    "audio_sha256": "0cb04ff19fa3bf71151deb9f6bf1bc33d8997767b1ae13e9beaa3f8031f51cbf"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "Y5GFPIlxS67k",
+    "actual_angle_deg": 100,
+    "audio_path": "Y5GFPIlxS67k_right_100.wav",
+    "audio_sha256": "164fa03f48d8dba3deead82ddbfe08cceb6c2cbccc8589f0a674b760761a5871"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "Y5GFPIlxS67k",
+    "actual_angle_deg": 120,
+    "audio_path": "Y5GFPIlxS67k_right_120.wav",
+    "audio_sha256": "3bf11ef5c2be2904ef3df463c72053d74aeb302960f8ddf05c835d48cdb69fc9"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "Y5GFPIlxS67k",
+    "actual_angle_deg": 140,
+    "audio_path": "Y5GFPIlxS67k_right_140.wav",
+    "audio_sha256": "0be8cf999fe464851e9b8858584fae98a526a239f27fe710a5bb2ee5f4a5b9a7"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "Y5GFPIlxS67k",
+    "actual_angle_deg": 160,
+    "audio_path": "Y5GFPIlxS67k_right_160.wav",
+    "audio_sha256": "0c4cdc6e136cdea46a369b649768837aa5514c46d81973c4cbe8293181a5a429"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "Y5GFPIlxS67k",
+    "actual_angle_deg": 180,
+    "audio_path": "Y5GFPIlxS67k_right_180.wav",
+    "audio_sha256": "b2ecaf07b45fd4266b967e1c0103b4e47112c9acf6b6fe236d52c59ff22ed2c0"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "YB8AD5d7pXdM",
+    "actual_angle_deg": 0,
+    "audio_path": "YB8AD5d7pXdM_right_000.wav",
+    "audio_sha256": "b6781419a7074997f347da342e4f22387afdd0965fdc67a48a3beca078bf6b0c"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "YB8AD5d7pXdM",
+    "actual_angle_deg": 20,
+    "audio_path": "YB8AD5d7pXdM_right_020.wav",
+    "audio_sha256": "eb5a46395b17f69735fa8bee1e8aa2eecc2614aeef0bc4abd0fb1e19cc0c20e0"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "YB8AD5d7pXdM",
+    "actual_angle_deg": 40,
+    "audio_path": "YB8AD5d7pXdM_right_040.wav",
+    "audio_sha256": "ee6014f22cf1ff7e609816fe1dcce1b25f7ab7ad90b5c094040c0e5757c28fa4"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "YB8AD5d7pXdM",
+    "actual_angle_deg": 60,
+    "audio_path": "YB8AD5d7pXdM_right_060.wav",
+    "audio_sha256": "b10cee50364c2f48ccc19ff4fc940bffa0ef66b2c2c374e0844cf4f0a30d9588"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "YB8AD5d7pXdM",
+    "actual_angle_deg": 80,
+    "audio_path": "YB8AD5d7pXdM_right_080.wav",
+    "audio_sha256": "72ce52555ef0a9b453b766fd2b7d05ddc1cab7ba9aad5848a019b3a7a3bbf99e"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "YB8AD5d7pXdM",
+    "actual_angle_deg": 100,
+    "audio_path": "YB8AD5d7pXdM_right_100.wav",
+    "audio_sha256": "84ff5e971f52f5b346c0495ab6f667ed2f90092bea066d96f3cee69d7a676a05"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "YB8AD5d7pXdM",
+    "actual_angle_deg": 120,
+    "audio_path": "YB8AD5d7pXdM_right_120.wav",
+    "audio_sha256": "3c275fd8120990ffb0c5d87ddd7dc7bc32983cefff2235d2bbf78fd386096a62"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "YB8AD5d7pXdM",
+    "actual_angle_deg": 140,
+    "audio_path": "YB8AD5d7pXdM_right_140.wav",
+    "audio_sha256": "c9259b5e2f6ba3381bb84ec81dbef9ee6c69aa0858d6b04d7946fab57e710c28"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "YB8AD5d7pXdM",
+    "actual_angle_deg": 160,
+    "audio_path": "YB8AD5d7pXdM_right_160.wav",
+    "audio_sha256": "b7ab4c555e55b6985116160a93887a71f5899169f88d08a027a67fee9307229a"
+  },
+  {
+    "sound_type": "Bird vocalization, bird call, bird song",
+    "clip_id": "YB8AD5d7pXdM",
+    "actual_angle_deg": 180,
+    "audio_path": "YB8AD5d7pXdM_right_180.wav",
+    "audio_sha256": "46bde3f804632647515d591d8e9ef6c170ead9cf917d950c3bffd609779d7727"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y6f1OGWQG9wc",
+    "actual_angle_deg": 0,
+    "audio_path": "Y6f1OGWQG9wc_right_000.wav",
+    "audio_sha256": "7f9db687dbf72e28727b491215237d0c6b7f47c50b6a40140462b451a1d3c845"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y6f1OGWQG9wc",
+    "actual_angle_deg": 20,
+    "audio_path": "Y6f1OGWQG9wc_right_020.wav",
+    "audio_sha256": "3a15fd381756cd0eb7f7cf89489b3975213c166642a078b03cf4fd65c548deac"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y6f1OGWQG9wc",
+    "actual_angle_deg": 40,
+    "audio_path": "Y6f1OGWQG9wc_right_040.wav",
+    "audio_sha256": "7014a1c8fa1231770bc0d4473ef83be8471ab74298c27507f74d28e1ac54e559"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y6f1OGWQG9wc",
+    "actual_angle_deg": 60,
+    "audio_path": "Y6f1OGWQG9wc_right_060.wav",
+    "audio_sha256": "f6404c11bb7d8e0d87fc5adfec93b1a98449dc9791294aeb125ab8e448c61189"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y6f1OGWQG9wc",
+    "actual_angle_deg": 80,
+    "audio_path": "Y6f1OGWQG9wc_right_080.wav",
+    "audio_sha256": "4b13b1214a8601aa3cb414349c8254790e77667f2782e51e38702b39652e51eb"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y6f1OGWQG9wc",
+    "actual_angle_deg": 100,
+    "audio_path": "Y6f1OGWQG9wc_right_100.wav",
+    "audio_sha256": "dc5116a19c15a3cb58702655a5a7971479a54d4ee550f6d42ee7976377f23a7b"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y6f1OGWQG9wc",
+    "actual_angle_deg": 120,
+    "audio_path": "Y6f1OGWQG9wc_right_120.wav",
+    "audio_sha256": "f1178842b55e3cdd8fa8d5d8f9e8b03170274fb9ca9b21ec068034ee3b3a1008"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y6f1OGWQG9wc",
+    "actual_angle_deg": 140,
+    "audio_path": "Y6f1OGWQG9wc_right_140.wav",
+    "audio_sha256": "33224f0953c518e6c7b13702fe3d1465e8f0b7e9451c35269224231ab76f35c1"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y6f1OGWQG9wc",
+    "actual_angle_deg": 160,
+    "audio_path": "Y6f1OGWQG9wc_right_160.wav",
+    "audio_sha256": "d75c9498d54b859c90f1488a0e60cdd7b7821f227d6dd8d08301b1f367a732f9"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y6f1OGWQG9wc",
+    "actual_angle_deg": 180,
+    "audio_path": "Y6f1OGWQG9wc_right_180.wav",
+    "audio_sha256": "d82bc7e5f9e7961b12795e29169b53c78b9ed75fbebbee71a8c0c8c91dab5a64"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y89-cWFtXz_U",
+    "actual_angle_deg": 0,
+    "audio_path": "Y89-cWFtXz_U_right_000.wav",
+    "audio_sha256": "223eeffc4f92eb6e0110c34581d494fcdf9ec4c3af32788e79b7d355efb71ac6"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y89-cWFtXz_U",
+    "actual_angle_deg": 20,
+    "audio_path": "Y89-cWFtXz_U_right_020.wav",
+    "audio_sha256": "064261b338dbeb0e8e685afced59a0cbd73f3f6da079c6cf3725f8a15957bdfe"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y89-cWFtXz_U",
+    "actual_angle_deg": 40,
+    "audio_path": "Y89-cWFtXz_U_right_040.wav",
+    "audio_sha256": "41a044f3e4438a9b3e0c9d11a63016818f19d6ec26d9ae835322c2adc2678985"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y89-cWFtXz_U",
+    "actual_angle_deg": 60,
+    "audio_path": "Y89-cWFtXz_U_right_060.wav",
+    "audio_sha256": "b62e510885722ef985db335f7f47f1c8d2485f47751e09cfb8da82d570ee9b09"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y89-cWFtXz_U",
+    "actual_angle_deg": 80,
+    "audio_path": "Y89-cWFtXz_U_right_080.wav",
+    "audio_sha256": "63a1d87468157e87ba39064a273fdf70f7b7fc98316377356845562e877aac63"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y89-cWFtXz_U",
+    "actual_angle_deg": 100,
+    "audio_path": "Y89-cWFtXz_U_right_100.wav",
+    "audio_sha256": "d4eed4d338149b5bf940b5875d035b3c8077078db03a37f3190178f262cf143a"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y89-cWFtXz_U",
+    "actual_angle_deg": 120,
+    "audio_path": "Y89-cWFtXz_U_right_120.wav",
+    "audio_sha256": "c058ddc9a35689f276743ab56ebcfb5d41f497bec75de1033313049812f72d9d"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y89-cWFtXz_U",
+    "actual_angle_deg": 140,
+    "audio_path": "Y89-cWFtXz_U_right_140.wav",
+    "audio_sha256": "08e904f3b2fe16fbc30cfc674b2b989918d747e1ecadb335598fbdb42cfadfbd"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y89-cWFtXz_U",
+    "actual_angle_deg": 160,
+    "audio_path": "Y89-cWFtXz_U_right_160.wav",
+    "audio_sha256": "45774f3121c9c24c78153bb8a524aec30d351b702b5f0b4dc1ff60cfa6ec5a5c"
+  },
+  {
+    "sound_type": "Alarm clock",
+    "clip_id": "Y89-cWFtXz_U",
+    "actual_angle_deg": 180,
+    "audio_path": "Y89-cWFtXz_U_right_180.wav",
+    "audio_sha256": "fe38443788f885a00fa13853becc55b204cf870cc7eb42d726ed76020904762b"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y1uRrh2ZClNY",
+    "actual_angle_deg": 0,
+    "audio_path": "Y1uRrh2ZClNY_right_000.wav",
+    "audio_sha256": "5c8e75a1c2f77d780c2f92a95632479f24c5bdeabc736d810bf831224ec4ebfa"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y1uRrh2ZClNY",
+    "actual_angle_deg": 20,
+    "audio_path": "Y1uRrh2ZClNY_right_020.wav",
+    "audio_sha256": "227425d4261a788a8470a257c47a487ccbf7c979ceffe8ca4c3dd1af74a9487c"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y1uRrh2ZClNY",
+    "actual_angle_deg": 40,
+    "audio_path": "Y1uRrh2ZClNY_right_040.wav",
+    "audio_sha256": "ac87b3affb967f5af1a288cd59a3d5752a3b55c7239a64ed6040df482ef2c052"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y1uRrh2ZClNY",
+    "actual_angle_deg": 60,
+    "audio_path": "Y1uRrh2ZClNY_right_060.wav",
+    "audio_sha256": "f9e667839379c7d82e960c12d2f05d8b616c533cf145a520affbef9842509395"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y1uRrh2ZClNY",
+    "actual_angle_deg": 80,
+    "audio_path": "Y1uRrh2ZClNY_right_080.wav",
+    "audio_sha256": "e59b3b41d6509635b6d736e477961cc17106f259aca89fcdfc30c6157eebdfad"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y1uRrh2ZClNY",
+    "actual_angle_deg": 100,
+    "audio_path": "Y1uRrh2ZClNY_right_100.wav",
+    "audio_sha256": "f74e6dc566c0e12489b94a7811519802d3e8e72695f551dffe2ba85dafff0a8b"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y1uRrh2ZClNY",
+    "actual_angle_deg": 120,
+    "audio_path": "Y1uRrh2ZClNY_right_120.wav",
+    "audio_sha256": "5c37de408d1c89737cddce13fd4856a4dea4e410f83579f34a1d97db5e56629b"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y1uRrh2ZClNY",
+    "actual_angle_deg": 140,
+    "audio_path": "Y1uRrh2ZClNY_right_140.wav",
+    "audio_sha256": "e2f7760a6b8b32fd1f7f469e53c717fbdf44cf9d60332436b587b2a578091107"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y1uRrh2ZClNY",
+    "actual_angle_deg": 160,
+    "audio_path": "Y1uRrh2ZClNY_right_160.wav",
+    "audio_sha256": "7dbf78c433f68cc28ca75684c2dcc738c2a9004f25e2ab5b82beea436292e194"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y1uRrh2ZClNY",
+    "actual_angle_deg": 180,
+    "audio_path": "Y1uRrh2ZClNY_right_180.wav",
+    "audio_sha256": "97b7a4e9928f44272c791043d83941936246ad9f3a00ba9e44be2fe484d5bb5f"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y3EcfiEc08zY",
+    "actual_angle_deg": 0,
+    "audio_path": "Y3EcfiEc08zY_right_000.wav",
+    "audio_sha256": "1e102c08e69bc16efb984c8cfe0d36a186849d5d36b7ddaa93e8e8808627a8b1"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y3EcfiEc08zY",
+    "actual_angle_deg": 20,
+    "audio_path": "Y3EcfiEc08zY_right_020.wav",
+    "audio_sha256": "079ac42d12b42f165d91dfc8e1cde439082a5f24797035d9c0d9e96dcbb3f4d1"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y3EcfiEc08zY",
+    "actual_angle_deg": 40,
+    "audio_path": "Y3EcfiEc08zY_right_040.wav",
+    "audio_sha256": "33c8473369d45ee7fe4b80c8047aa699d2eb9e560ce76f5bf1b0db86451d6e27"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y3EcfiEc08zY",
+    "actual_angle_deg": 60,
+    "audio_path": "Y3EcfiEc08zY_right_060.wav",
+    "audio_sha256": "8a09eed77b5c7eb983e70ca5bc24d0d379fa572b63af8a492e367d3d038901d2"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y3EcfiEc08zY",
+    "actual_angle_deg": 80,
+    "audio_path": "Y3EcfiEc08zY_right_080.wav",
+    "audio_sha256": "95a5117b6f15905438dcd6d1e6725a23e856155afd15d738afdb3d9e3aeb8012"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y3EcfiEc08zY",
+    "actual_angle_deg": 100,
+    "audio_path": "Y3EcfiEc08zY_right_100.wav",
+    "audio_sha256": "9314c284fd8ce6260d9cba669652f98897b7990aba2e05b8dbc34f8a99d6fcab"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y3EcfiEc08zY",
+    "actual_angle_deg": 120,
+    "audio_path": "Y3EcfiEc08zY_right_120.wav",
+    "audio_sha256": "0928768364755f189f10dfb14e983bc643327642ea6dcf04d007595f9920bf51"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y3EcfiEc08zY",
+    "actual_angle_deg": 140,
+    "audio_path": "Y3EcfiEc08zY_right_140.wav",
+    "audio_sha256": "24e06d5825ce68f98a78f09baecf248271dfb5690c5441d25065d1a54afa7f3b"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y3EcfiEc08zY",
+    "actual_angle_deg": 160,
+    "audio_path": "Y3EcfiEc08zY_right_160.wav",
+    "audio_sha256": "a5c480cb40ea89b1b37884e8512d9b90ffb09c48017dbdc6dff0e4cb0bd3a37d"
+  },
+  {
+    "sound_type": "Clapping",
+    "clip_id": "Y3EcfiEc08zY",
+    "actual_angle_deg": 180,
+    "audio_path": "Y3EcfiEc08zY_right_180.wav",
+    "audio_sha256": "f6fe6ad7a02fb8516d7f9de8b24eef2f0f76fd414a1fa3ed46b5baa1455350ce"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y3gCD4JFbxuo",
+    "actual_angle_deg": 0,
+    "audio_path": "Y3gCD4JFbxuo_right_000.wav",
+    "audio_sha256": "f84b332e9d316d19a01e18a09d39e640ca3d1ba5b5245761fb384866d45d60ac"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y3gCD4JFbxuo",
+    "actual_angle_deg": 20,
+    "audio_path": "Y3gCD4JFbxuo_right_020.wav",
+    "audio_sha256": "53160a87d58f53a4277be15521b492788de063ef76eb4fc20e22f788e9fea651"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y3gCD4JFbxuo",
+    "actual_angle_deg": 40,
+    "audio_path": "Y3gCD4JFbxuo_right_040.wav",
+    "audio_sha256": "884b4fc7d4b9a81fb1ec44ccf0fa4c25d1edc3d386ed779521a0e01673ef0c00"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y3gCD4JFbxuo",
+    "actual_angle_deg": 60,
+    "audio_path": "Y3gCD4JFbxuo_right_060.wav",
+    "audio_sha256": "6292b3213c6b973853c7b4b8d316a74a8deb52533109f5b7713f1bb571e2d273"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y3gCD4JFbxuo",
+    "actual_angle_deg": 80,
+    "audio_path": "Y3gCD4JFbxuo_right_080.wav",
+    "audio_sha256": "6a89ae50316539c082c76c87034f30d084fc4bac4994b54cd24b82c1a1e47d3f"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y3gCD4JFbxuo",
+    "actual_angle_deg": 100,
+    "audio_path": "Y3gCD4JFbxuo_right_100.wav",
+    "audio_sha256": "71bb57420b0c1bf47396aeea8b22957d52bfe9c21b725a5f743b0f65d65b6efc"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y3gCD4JFbxuo",
+    "actual_angle_deg": 120,
+    "audio_path": "Y3gCD4JFbxuo_right_120.wav",
+    "audio_sha256": "23e37b1926e727e67d4026e6d9bd96a3f6f3ad838f356ea605f467e8c01cf732"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y3gCD4JFbxuo",
+    "actual_angle_deg": 140,
+    "audio_path": "Y3gCD4JFbxuo_right_140.wav",
+    "audio_sha256": "0c412d95c92d205e6d1faeab72b5222bb1ebbbea009e14cecbe0df1d5c703c63"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y3gCD4JFbxuo",
+    "actual_angle_deg": 160,
+    "audio_path": "Y3gCD4JFbxuo_right_160.wav",
+    "audio_sha256": "08c2d813e62bbfb183af1f9814fc872af07a5cc0618e2f91f8b0e89c1a68557f"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y3gCD4JFbxuo",
+    "actual_angle_deg": 180,
+    "audio_path": "Y3gCD4JFbxuo_right_180.wav",
+    "audio_sha256": "236a9d6d6d56108285b7a78eb5a2b89bb3df9ba26174d2b478375696b5401cf8"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y4AWUlyZP_CM",
+    "actual_angle_deg": 0,
+    "audio_path": "Y4AWUlyZP_CM_right_000.wav",
+    "audio_sha256": "ced12270a231ce4832a890074058070c001cb9d03efc547a5b639428d1273238"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y4AWUlyZP_CM",
+    "actual_angle_deg": 20,
+    "audio_path": "Y4AWUlyZP_CM_right_020.wav",
+    "audio_sha256": "58648fb2bc3791aaf464b63325439f0d104e9ca305317902a0dfbfa692e74a52"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y4AWUlyZP_CM",
+    "actual_angle_deg": 40,
+    "audio_path": "Y4AWUlyZP_CM_right_040.wav",
+    "audio_sha256": "da8c70e251533aa2175ca0337ba426cc7b2e5b604af6160a89af03af372053a2"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y4AWUlyZP_CM",
+    "actual_angle_deg": 60,
+    "audio_path": "Y4AWUlyZP_CM_right_060.wav",
+    "audio_sha256": "e1a637aae706b9e3989f3d1b77a47ee3829a19386ffdf35020d243e4056b8610"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y4AWUlyZP_CM",
+    "actual_angle_deg": 80,
+    "audio_path": "Y4AWUlyZP_CM_right_080.wav",
+    "audio_sha256": "e39b3d10b4735bf1c20a7f1d65e62596d6e06f538845a1fcf94923265a0dc70b"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y4AWUlyZP_CM",
+    "actual_angle_deg": 100,
+    "audio_path": "Y4AWUlyZP_CM_right_100.wav",
+    "audio_sha256": "fad4d3240c9d43cf74caa1cf0582beb38d468aeb8b37137f4196fca4b81be976"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y4AWUlyZP_CM",
+    "actual_angle_deg": 120,
+    "audio_path": "Y4AWUlyZP_CM_right_120.wav",
+    "audio_sha256": "eced458956e2455fe331dc4f5929c398826e315b917466173c9568b2d495930d"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y4AWUlyZP_CM",
+    "actual_angle_deg": 140,
+    "audio_path": "Y4AWUlyZP_CM_right_140.wav",
+    "audio_sha256": "9e6a9033063657764edf6f317b4b925b45079ba081b2ddd933132532e3089a50"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y4AWUlyZP_CM",
+    "actual_angle_deg": 160,
+    "audio_path": "Y4AWUlyZP_CM_right_160.wav",
+    "audio_sha256": "aaaaeb3a116ee24c7f901a3381fdbea2b616cfb3aff9e5cbea88b74457093a56"
+  },
+  {
+    "sound_type": "Laughter",
+    "clip_id": "Y4AWUlyZP_CM",
+    "actual_angle_deg": 180,
+    "audio_path": "Y4AWUlyZP_CM_right_180.wav",
+    "audio_sha256": "29503e817d2136914c871066da2b8fe8aabfa9872e33219600400b62abe8f59e"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "YnG_fip-JlWs",
+    "actual_angle_deg": 0,
+    "audio_path": "YnG_fip-JlWs_right_000.wav",
+    "audio_sha256": "d214dcf59cdad5aebb3c4a27bd537357039224f844ee542bf7735650ba649aad"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "YnG_fip-JlWs",
+    "actual_angle_deg": 20,
+    "audio_path": "YnG_fip-JlWs_right_020.wav",
+    "audio_sha256": "284c8dd09e0f042559b8e7ca1e05a36b73c88859ce876c7b30c131700633dfcc"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "YnG_fip-JlWs",
+    "actual_angle_deg": 40,
+    "audio_path": "YnG_fip-JlWs_right_040.wav",
+    "audio_sha256": "fef2dedd9b6f5c6706797882a8db4e1bdfef32449d6ed94871200b10a1a0c80d"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "YnG_fip-JlWs",
+    "actual_angle_deg": 60,
+    "audio_path": "YnG_fip-JlWs_right_060.wav",
+    "audio_sha256": "5efa0cdde0ff5cde218b79a986439763c7558273ec493d2889715f5d53b764a6"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "YnG_fip-JlWs",
+    "actual_angle_deg": 80,
+    "audio_path": "YnG_fip-JlWs_right_080.wav",
+    "audio_sha256": "4eb2a2c10f8e3b6bc751991ebe8f7b73db766b0ab9aa85fad711f7e1a4e0f26c"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "YnG_fip-JlWs",
+    "actual_angle_deg": 100,
+    "audio_path": "YnG_fip-JlWs_right_100.wav",
+    "audio_sha256": "ec9c6ffeb608b2281a258cfd7a8607cb465d92dd33dafb96c75cab6847b358a6"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "YnG_fip-JlWs",
+    "actual_angle_deg": 120,
+    "audio_path": "YnG_fip-JlWs_right_120.wav",
+    "audio_sha256": "4ec7874031c07f93a0f6bd875c71698ef9234ed67d433022487f3c1e9503abfd"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "YnG_fip-JlWs",
+    "actual_angle_deg": 140,
+    "audio_path": "YnG_fip-JlWs_right_140.wav",
+    "audio_sha256": "0b9432abbc53a09e266cce086f9976f8b21556b9267bcf31c85b97cc9eb9d3e3"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "YnG_fip-JlWs",
+    "actual_angle_deg": 160,
+    "audio_path": "YnG_fip-JlWs_right_160.wav",
+    "audio_sha256": "9c1585782a9eaffa7d54d6deec60c958bdbfd62f0809eee66c6ee2b02723af5d"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "YnG_fip-JlWs",
+    "actual_angle_deg": 180,
+    "audio_path": "YnG_fip-JlWs_right_180.wav",
+    "audio_sha256": "a1e088c5f5adaf3ee569cdf8e21be9cfc7f3e5af03b99da889c633a4a50a8eb7"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "Y-6cTEqIcics",
+    "actual_angle_deg": 0,
+    "audio_path": "Y-6cTEqIcics_right_000.wav",
+    "audio_sha256": "75800addcecf38be59721c5737df2bf9713b374bd46ae84789754092f670e9ba"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "Y-6cTEqIcics",
+    "actual_angle_deg": 20,
+    "audio_path": "Y-6cTEqIcics_right_020.wav",
+    "audio_sha256": "a6c9717185e8bb0e271702cae87902a2947e342a7381737fd21655d880477d6f"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "Y-6cTEqIcics",
+    "actual_angle_deg": 40,
+    "audio_path": "Y-6cTEqIcics_right_040.wav",
+    "audio_sha256": "85eba3af5ca00bb10934fcc19808452176967d59c7f24dcf4a3843e63f62bc9c"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "Y-6cTEqIcics",
+    "actual_angle_deg": 60,
+    "audio_path": "Y-6cTEqIcics_right_060.wav",
+    "audio_sha256": "f00a7069708bd2bcab637e8e5eefb8a1ba80bc9fb0f1830ed75f4e3112bbbf0e"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "Y-6cTEqIcics",
+    "actual_angle_deg": 80,
+    "audio_path": "Y-6cTEqIcics_right_080.wav",
+    "audio_sha256": "29129a699b612c9585b9f5ce39eeadb87129fe54712a1a169e7ce6f768bc3e58"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "Y-6cTEqIcics",
+    "actual_angle_deg": 100,
+    "audio_path": "Y-6cTEqIcics_right_100.wav",
+    "audio_sha256": "7e762a674071d2a89967b24b4010e5fbcb5ddb7066568ea8cb7e1d7cdba46314"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "Y-6cTEqIcics",
+    "actual_angle_deg": 120,
+    "audio_path": "Y-6cTEqIcics_right_120.wav",
+    "audio_sha256": "acf6fcc2f0f10a0b75cede0b58a65086f5b45ae4df51f2c2ff9b47e9cc3f0540"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "Y-6cTEqIcics",
+    "actual_angle_deg": 140,
+    "audio_path": "Y-6cTEqIcics_right_140.wav",
+    "audio_sha256": "7193d3c076f2c74387b5beee68157578ccfa012de01ab2cef088852a34cf10b4"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "Y-6cTEqIcics",
+    "actual_angle_deg": 160,
+    "audio_path": "Y-6cTEqIcics_right_160.wav",
+    "audio_sha256": "0d59816253b865183fcb4de137e830fc7bf11dda1dfdcf91773afa570ca9e1de"
+  },
+  {
+    "sound_type": "Siren",
+    "clip_id": "Y-6cTEqIcics",
+    "actual_angle_deg": 180,
+    "audio_path": "Y-6cTEqIcics_right_180.wav",
+    "audio_sha256": "5a7c6660f7e58f36d3a94fbd137990291e4b021f6fbd719f7fc1da3a150c6615"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-hA3ZkfDz30",
+    "actual_angle_deg": 0,
+    "audio_path": "Y-hA3ZkfDz30_right_000.wav",
+    "audio_sha256": "3659673195ce4cad342891b0f5d2d7b868fd163c0a0a8fbf85570dee83719c70"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-hA3ZkfDz30",
+    "actual_angle_deg": 20,
+    "audio_path": "Y-hA3ZkfDz30_right_020.wav",
+    "audio_sha256": "b6763ebafae7bcfb8f559ac2d84183f4a3ee9985d4e9fd6c15d6458557fb918f"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-hA3ZkfDz30",
+    "actual_angle_deg": 40,
+    "audio_path": "Y-hA3ZkfDz30_right_040.wav",
+    "audio_sha256": "12add3f2f51c729e07a275a46f0ae4090e4746bcf4c70ccbcfe26b8d440536d8"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-hA3ZkfDz30",
+    "actual_angle_deg": 60,
+    "audio_path": "Y-hA3ZkfDz30_right_060.wav",
+    "audio_sha256": "45228c49f8a273b35608d0db978a18ba044c115084f393cbffef8045bf744c70"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-hA3ZkfDz30",
+    "actual_angle_deg": 80,
+    "audio_path": "Y-hA3ZkfDz30_right_080.wav",
+    "audio_sha256": "a737a04e98fa97893fec84c6ce37535a30edc15e7f483c25beb9e2d53f3fbc92"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-hA3ZkfDz30",
+    "actual_angle_deg": 100,
+    "audio_path": "Y-hA3ZkfDz30_right_100.wav",
+    "audio_sha256": "e025a49ea3dd7a7e48672d0b1af7154cae09e630acbe171872a55cec78f4702a"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-hA3ZkfDz30",
+    "actual_angle_deg": 120,
+    "audio_path": "Y-hA3ZkfDz30_right_120.wav",
+    "audio_sha256": "eac76330ef16817fb8a0e2f88a0e92568e10167e1ba7fcbed4f30e93dafd5a5c"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-hA3ZkfDz30",
+    "actual_angle_deg": 140,
+    "audio_path": "Y-hA3ZkfDz30_right_140.wav",
+    "audio_sha256": "73028fa34dbd10e3aafa9ceaa43726d5e40eb2ffed84ffcf63b6244b551582b3"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-hA3ZkfDz30",
+    "actual_angle_deg": 160,
+    "audio_path": "Y-hA3ZkfDz30_right_160.wav",
+    "audio_sha256": "c4ec770e683366245f7c33bd50d7e0d0a6e856adbbf05484fc29bb41c60e97cd"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-hA3ZkfDz30",
+    "actual_angle_deg": 180,
+    "audio_path": "Y-hA3ZkfDz30_right_180.wav",
+    "audio_sha256": "d4c0b7a7c0666d376dc4983ec847bf5dc95148815848a7443ebe9f8f63d25c3c"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-kWlE2dkoxc",
+    "actual_angle_deg": 0,
+    "audio_path": "Y-kWlE2dkoxc_right_000.wav",
+    "audio_sha256": "dc12821cb4966e1b99b3d2216410ca50013d6896754af8defbaab27f1a2ad341"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-kWlE2dkoxc",
+    "actual_angle_deg": 20,
+    "audio_path": "Y-kWlE2dkoxc_right_020.wav",
+    "audio_sha256": "aadf5f3401ab3721d8ef2eaf67f75c467111e9617802bc146599b41ce9b03b23"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-kWlE2dkoxc",
+    "actual_angle_deg": 40,
+    "audio_path": "Y-kWlE2dkoxc_right_040.wav",
+    "audio_sha256": "3d7dff73ee6b38b0bb8caa439b7be1390d674a34d0f6bb988741bc8e0c180739"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-kWlE2dkoxc",
+    "actual_angle_deg": 60,
+    "audio_path": "Y-kWlE2dkoxc_right_060.wav",
+    "audio_sha256": "5fe5815cb709276aaf1d493520c704ab346bf5c4b6eb5a122484baa5bd7b2862"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-kWlE2dkoxc",
+    "actual_angle_deg": 80,
+    "audio_path": "Y-kWlE2dkoxc_right_080.wav",
+    "audio_sha256": "0d4fcff8b5e720b613f6e1856be4872c3dff0c2daa6d94ae6578375be021cc67"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-kWlE2dkoxc",
+    "actual_angle_deg": 100,
+    "audio_path": "Y-kWlE2dkoxc_right_100.wav",
+    "audio_sha256": "5efe895b9d0fc5c720b6cbaa2b4d3c8ba65f8578fc57de6e5bd2d9c77da80fbd"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-kWlE2dkoxc",
+    "actual_angle_deg": 120,
+    "audio_path": "Y-kWlE2dkoxc_right_120.wav",
+    "audio_sha256": "eb426eee13dca5b0b14691c6a16179ece1b1bee5179baea692bd1734377671b8"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-kWlE2dkoxc",
+    "actual_angle_deg": 140,
+    "audio_path": "Y-kWlE2dkoxc_right_140.wav",
+    "audio_sha256": "bc9f4c472a6e60e9ccfbd16cd2b9012e6bced9a647ee49134f38e88a1853ad2c"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-kWlE2dkoxc",
+    "actual_angle_deg": 160,
+    "audio_path": "Y-kWlE2dkoxc_right_160.wav",
+    "audio_sha256": "cde49a0c499eeb1021cb5d4a3a42714f657e2dc8601b7835d49742012a0b9ab7"
+  },
+  {
+    "sound_type": "Vacuum cleaner",
+    "clip_id": "Y-kWlE2dkoxc",
+    "actual_angle_deg": 180,
+    "audio_path": "Y-kWlE2dkoxc_right_180.wav",
+    "audio_sha256": "98dc5bea764bf94d33afd8f5a2886e06f1d48b5e0cc6aaf5ca622ced76078b80"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YIrHeHYooRs8",
+    "actual_angle_deg": 0,
+    "audio_path": "YIrHeHYooRs8_right_000.wav",
+    "audio_sha256": "958dd1e1c074abfde113c0e4b708bf41ae7308f8830028f4be706230f4c87ce7"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YIrHeHYooRs8",
+    "actual_angle_deg": 20,
+    "audio_path": "YIrHeHYooRs8_right_020.wav",
+    "audio_sha256": "f55084d110f3e9560c82dd668221bcf95cef3787e4755753163779d11e6efd1f"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YIrHeHYooRs8",
+    "actual_angle_deg": 40,
+    "audio_path": "YIrHeHYooRs8_right_040.wav",
+    "audio_sha256": "1a624d786639f4015754691da8ef0dbe191cd1f2499d9a9f9157afc2156d91a2"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YIrHeHYooRs8",
+    "actual_angle_deg": 60,
+    "audio_path": "YIrHeHYooRs8_right_060.wav",
+    "audio_sha256": "6208028654562b4a8ae7c89aee02f30d92752217cf41079a5e3dd6c6f870315a"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YIrHeHYooRs8",
+    "actual_angle_deg": 80,
+    "audio_path": "YIrHeHYooRs8_right_080.wav",
+    "audio_sha256": "438a5896eb3b776dd4066bdd0601a41e412ef2e695b61967c93d1d3637d73855"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YIrHeHYooRs8",
+    "actual_angle_deg": 100,
+    "audio_path": "YIrHeHYooRs8_right_100.wav",
+    "audio_sha256": "1b8145ae856da2624ab08863cfeb48e5b4bd05593e7c098dc3658371359593ce"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YIrHeHYooRs8",
+    "actual_angle_deg": 120,
+    "audio_path": "YIrHeHYooRs8_right_120.wav",
+    "audio_sha256": "8c481c32d85ab9fa99c938fb3054aad53d4de796ee12c55820d4df010db434e5"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YIrHeHYooRs8",
+    "actual_angle_deg": 140,
+    "audio_path": "YIrHeHYooRs8_right_140.wav",
+    "audio_sha256": "276c35fc7258639e513148ca902dfc3c1e0bb7491d64c03c6bb8c92a9ac4a0b1"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YIrHeHYooRs8",
+    "actual_angle_deg": 160,
+    "audio_path": "YIrHeHYooRs8_right_160.wav",
+    "audio_sha256": "c928d42847a197ba84fa83e9dd51ace407f7d02bc1ce9a201cf4c14091580e06"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YIrHeHYooRs8",
+    "actual_angle_deg": 180,
+    "audio_path": "YIrHeHYooRs8_right_180.wav",
+    "audio_sha256": "95b07d29d878127b0e378c371a8a613e142f26406ac092289d0a8ad9905815e3"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YZzVYk4bLuwY",
+    "actual_angle_deg": 0,
+    "audio_path": "YZzVYk4bLuwY_right_000.wav",
+    "audio_sha256": "b8ba8a0ed853ea168ab99be189af0a8459f540312d9ec3f301e1fce0e368a01d"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YZzVYk4bLuwY",
+    "actual_angle_deg": 20,
+    "audio_path": "YZzVYk4bLuwY_right_020.wav",
+    "audio_sha256": "56069e02e4efce9574692e89f16f2254fa9415a6f1234f111f1c6876f6818772"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YZzVYk4bLuwY",
+    "actual_angle_deg": 40,
+    "audio_path": "YZzVYk4bLuwY_right_040.wav",
+    "audio_sha256": "091e1834fc0438537f9fb0fb4e2d47c92b20e204bfb0085ff9e51db86a940637"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YZzVYk4bLuwY",
+    "actual_angle_deg": 60,
+    "audio_path": "YZzVYk4bLuwY_right_060.wav",
+    "audio_sha256": "e4cd27c99f779399361ff0116a62014dbccc8bf6142cf97d1a963f49ababb91d"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YZzVYk4bLuwY",
+    "actual_angle_deg": 80,
+    "audio_path": "YZzVYk4bLuwY_right_080.wav",
+    "audio_sha256": "39a5234b3f8ba9db4e7c3ce778ccfe3a90099513e6a816ee264700cd42ad3f58"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YZzVYk4bLuwY",
+    "actual_angle_deg": 100,
+    "audio_path": "YZzVYk4bLuwY_right_100.wav",
+    "audio_sha256": "d51d420b69428c95a2ad5939b49888c40cdb1942e8397f0a25d481149946997b"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YZzVYk4bLuwY",
+    "actual_angle_deg": 120,
+    "audio_path": "YZzVYk4bLuwY_right_120.wav",
+    "audio_sha256": "552c362240c035f2dbbae2f97e19cc7ebb6968b49acf793e2eb74ba4b011380f"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YZzVYk4bLuwY",
+    "actual_angle_deg": 140,
+    "audio_path": "YZzVYk4bLuwY_right_140.wav",
+    "audio_sha256": "21338cc1e650d7af8194775a5a2a9d1de4019c9fd0a01cb5e733285dc0cd63ba"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YZzVYk4bLuwY",
+    "actual_angle_deg": 160,
+    "audio_path": "YZzVYk4bLuwY_right_160.wav",
+    "audio_sha256": "b2fe01ef2b946b5432c97f5a5e08a7321e056f5e98c4378c9ee31ae726f47579"
+  },
+  {
+    "sound_type": "Typing",
+    "clip_id": "YZzVYk4bLuwY",
+    "actual_angle_deg": 180,
+    "audio_path": "YZzVYk4bLuwY_right_180.wav",
+    "audio_sha256": "870e335af07731d511348cbae8903ea9af0c5940c885b031f8b10c6bb12cb51f"
+  }
+]
