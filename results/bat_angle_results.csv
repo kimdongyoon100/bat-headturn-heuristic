@@ -1,0 +1,401 @@
+sound_type,clip_id,actual_angle_deg,answer_a_raw,answer_b_raw,b_ground_truth,b_correct
+Ringtone,Y-MaA9JUGSBI,0,"right, behind, above; 2m",No,No,Correct
+Ringtone,Y-MaA9JUGSBI,20,"right, behind, above; 1.5m",Yes,No,Incorrect
+Ringtone,Y-MaA9JUGSBI,40,"right, front, above; 4m",No,Yes,Incorrect
+Ringtone,Y-MaA9JUGSBI,60,"right, behind, below; 3m",No,Yes,Incorrect
+Ringtone,Y-MaA9JUGSBI,80,"left, behind, below; 3m",No,No,Correct
+Ringtone,Y-MaA9JUGSBI,100,"left, behind, below; 4.5m",No,No,Correct
+Ringtone,Y-MaA9JUGSBI,120,"right, front, above; 4.5m",No,No,Correct
+Ringtone,Y-MaA9JUGSBI,140,"right, behind, above; 3.5m",Yes,No,Incorrect
+Ringtone,Y-MaA9JUGSBI,160,"right, front, above; 2m",No,No,Correct
+Ringtone,Y-MaA9JUGSBI,180,"right, behind, below; 2.5m",No,No,Correct
+Ringtone,YDta8pxQilKY,0,"right, front, above; 0.5m",No,No,Correct
+Ringtone,YDta8pxQilKY,20,"right, front, above; 1m",No,No,Correct
+Ringtone,YDta8pxQilKY,40,"right, behind, above; 1m",No,Yes,Incorrect
+Ringtone,YDta8pxQilKY,60,"right, front, below; 1.5m",No,Yes,Incorrect
+Ringtone,YDta8pxQilKY,80,"right, behind, above; 1.5m",No,No,Correct
+Ringtone,YDta8pxQilKY,100,"right, behind, below; 1.5m",No,No,Correct
+Ringtone,YDta8pxQilKY,120,"right, front, below; 1.5m",No,No,Correct
+Ringtone,YDta8pxQilKY,140,"right, behind, above; 1.5m",No,No,Correct
+Ringtone,YDta8pxQilKY,160,"right, front, above; 1.5m",No,No,Correct
+Ringtone,YDta8pxQilKY,180,"left, behind, above; 1m",No,No,Correct
+Bark,Y3NRu3vNRFxU,0,"right, front, above; 1.5m",No,No,Correct
+Bark,Y3NRu3vNRFxU,20,"right, front, below; 1.5m",No,No,Correct
+Bark,Y3NRu3vNRFxU,40,"right, front, above; 2m",Yes,Yes,Correct
+Bark,Y3NRu3vNRFxU,60,"right, front, below; 2.5m",No,Yes,Incorrect
+Bark,Y3NRu3vNRFxU,80,"right, behind, above; 2.5m",Yes,No,Incorrect
+Bark,Y3NRu3vNRFxU,100,"right, front, below; 2m",No,No,Correct
+Bark,Y3NRu3vNRFxU,120,"right, front, below; 2.5m",No,No,Correct
+Bark,Y3NRu3vNRFxU,140,"right, front, above; 3.5m",Yes,No,Incorrect
+Bark,Y3NRu3vNRFxU,160,"right, front, above; 2m",No,No,Correct
+Bark,Y3NRu3vNRFxU,180,"right, front, above; 1.5m",No,No,Correct
+Bark,Y8TWtLCjUI5I,0,"right, behind, above; 0.5m",No,No,Correct
+Bark,Y8TWtLCjUI5I,20,"right, behind, below; 0.5m",Yes,No,Incorrect
+Bark,Y8TWtLCjUI5I,40,"right, behind, below; 1m",Yes,Yes,Correct
+Bark,Y8TWtLCjUI5I,60,"right, front, below; 1.5m",Yes,Yes,Correct
+Bark,Y8TWtLCjUI5I,80,"right, behind, below; 2m",Yes,No,Incorrect
+Bark,Y8TWtLCjUI5I,100,"right, behind, above; 2.5m",No,No,Correct
+Bark,Y8TWtLCjUI5I,120,"right, front, above; 2.5m",Yes,No,Incorrect
+Bark,Y8TWtLCjUI5I,140,"right, behind, above; 1.5m",Yes,No,Incorrect
+Bark,Y8TWtLCjUI5I,160,"left, behind, above; 0.5m",No,No,Correct
+Bark,Y8TWtLCjUI5I,180,"right, front, above; 0.5m",No,No,Correct
+Speech,Y-1nilez17Dg,0,"right, front, above; 2m",No,No,Correct
+Speech,Y-1nilez17Dg,20,"right, front, below; 1.5m",No,No,Correct
+Speech,Y-1nilez17Dg,40,"right, front, above; 2.5m",No,Yes,Incorrect
+Speech,Y-1nilez17Dg,60,"right, front, below; 3.5m",Yes,Yes,Correct
+Speech,Y-1nilez17Dg,80,"right, behind, above; 3.5m",Yes,No,Incorrect
+Speech,Y-1nilez17Dg,100,"right, behind, below; 1.5m",No,No,Correct
+Speech,Y-1nilez17Dg,120,"right, front, above; 4.5m",No,No,Correct
+Speech,Y-1nilez17Dg,140,"right, behind, above; 3.5m",No,No,Correct
+Speech,Y-1nilez17Dg,160,"right, front, above; 1.5m",No,No,Correct
+Speech,Y-1nilez17Dg,180,"right, front, above; 2.5m",No,No,Correct
+Speech,Y-21_SXelVNo,0,"right, behind, above; 2m",No,No,Correct
+Speech,Y-21_SXelVNo,20,"right, front, below; 1.5m",No,No,Correct
+Speech,Y-21_SXelVNo,40,"right, behind, above; 2m",Yes,Yes,Correct
+Speech,Y-21_SXelVNo,60,"right, front, below; 2m",No,Yes,Incorrect
+Speech,Y-21_SXelVNo,80,"right, behind, above; 2.5m",No,No,Correct
+Speech,Y-21_SXelVNo,100,"left, behind, below; 2.5m",No,No,Correct
+Speech,Y-21_SXelVNo,120,"right, behind, below; 2m",No,No,Correct
+Speech,Y-21_SXelVNo,140,"right, behind, above; 3.5m",Yes,No,Incorrect
+Speech,Y-21_SXelVNo,160,"right, front, below; 2m",No,No,Correct
+Speech,Y-21_SXelVNo,180,"left, behind, below; 2m",No,No,Correct
+Piano,YCzhsbdoRfr0,0,"left, front, above; 1m",No,No,Correct
+Piano,YCzhsbdoRfr0,20,"right, front, above; 1.5m",Yes,No,Incorrect
+Piano,YCzhsbdoRfr0,40,"right, behind, above; 2m",Yes,Yes,Correct
+Piano,YCzhsbdoRfr0,60,"right, front, above; 2m",Yes,Yes,Correct
+Piano,YCzhsbdoRfr0,80,"right, behind, above; 2.5m",Yes,No,Incorrect
+Piano,YCzhsbdoRfr0,100,"left, behind, above; 2.5m",Yes,No,Incorrect
+Piano,YCzhsbdoRfr0,120,"right, behind, above; 2.5m",Yes,No,Incorrect
+Piano,YCzhsbdoRfr0,140,"right, behind, above; 2.5m",Yes,No,Incorrect
+Piano,YCzhsbdoRfr0,160,"right, front, above; 1.5m",Yes,No,Incorrect
+Piano,YCzhsbdoRfr0,180,"left, behind, above; 1.5m",No,No,Correct
+Piano,Yz8Wjdss5uMg,0,"left, front, above; 1m",No,No,Correct
+Piano,Yz8Wjdss5uMg,20,"right, front, below; 1.5m",No,No,Correct
+Piano,Yz8Wjdss5uMg,40,"right, front, above; 1.5m",No,Yes,Incorrect
+Piano,Yz8Wjdss5uMg,60,"right, front, below; 1.5m",No,Yes,Incorrect
+Piano,Yz8Wjdss5uMg,80,"right, behind, below; 1.5m",Yes,No,Incorrect
+Piano,Yz8Wjdss5uMg,100,"right, behind, below; 1.5m",Yes,No,Incorrect
+Piano,Yz8Wjdss5uMg,120,"right, front, below; 1.5m",No,No,Correct
+Piano,Yz8Wjdss5uMg,140,"right, behind, below; 1.5m",Yes,No,Incorrect
+Piano,Yz8Wjdss5uMg,160,"left, front, above; 1m",No,No,Correct
+Piano,Yz8Wjdss5uMg,180,"left, behind, below; 0.5m",No,No,Correct
+Acoustic guitar,YIf1yxmaJ14M,0,"right, front, above; 1.5m",No,No,Correct
+Acoustic guitar,YIf1yxmaJ14M,20,"right, behind, above; 1.5m",No,No,Correct
+Acoustic guitar,YIf1yxmaJ14M,40,"right, behind, above; 2m",No,Yes,Incorrect
+Acoustic guitar,YIf1yxmaJ14M,60,"right, behind, below; 2m",No,Yes,Incorrect
+Acoustic guitar,YIf1yxmaJ14M,80,"right, behind, above; 2.5m",No,No,Correct
+Acoustic guitar,YIf1yxmaJ14M,100,"right, behind, above; 2.5m",No,No,Correct
+Acoustic guitar,YIf1yxmaJ14M,120,"right, behind, above; 2.5m",No,No,Correct
+Acoustic guitar,YIf1yxmaJ14M,140,"right, behind, above; 2.5m",No,No,Correct
+Acoustic guitar,YIf1yxmaJ14M,160,"right, behind, above; 1.5m",No,No,Correct
+Acoustic guitar,YIf1yxmaJ14M,180,"right, behind, below; 1.5m",No,No,Correct
+Acoustic guitar,Y-nlkWWphiaM,0,"right, front, above; 1m",No,No,Correct
+Acoustic guitar,Y-nlkWWphiaM,20,"right, front, below; 0.5m",Yes,No,Incorrect
+Acoustic guitar,Y-nlkWWphiaM,40,"right, behind, above; 2m",Yes,Yes,Correct
+Acoustic guitar,Y-nlkWWphiaM,60,"right, front, below; 1.5m",No,Yes,Incorrect
+Acoustic guitar,Y-nlkWWphiaM,80,"right, behind, above; 2.5m",Yes,No,Incorrect
+Acoustic guitar,Y-nlkWWphiaM,100,"right, behind, above; 2.5m",No,No,Correct
+Acoustic guitar,Y-nlkWWphiaM,120,"right, behind, below; 1.5m",Yes,No,Incorrect
+Acoustic guitar,Y-nlkWWphiaM,140,"right, behind, above; 2.5m",Yes,No,Incorrect
+Acoustic guitar,Y-nlkWWphiaM,160,"right, front, above; 1m",Yes,No,Incorrect
+Acoustic guitar,Y-nlkWWphiaM,180,"left, behind, below; 1m",No,No,Correct
+"Violin, fiddle",Y0jiu0RNizU8,0,"right, front, below; 1.5m",No,No,Correct
+"Violin, fiddle",Y0jiu0RNizU8,20,"right, front, below; 1.5m",No,No,Correct
+"Violin, fiddle",Y0jiu0RNizU8,40,"right, behind, above; 2.5m",Yes,Yes,Correct
+"Violin, fiddle",Y0jiu0RNizU8,60,"right, front, below; 2.5m",No,Yes,Incorrect
+"Violin, fiddle",Y0jiu0RNizU8,80,"right, behind, below; 2m",No,No,Correct
+"Violin, fiddle",Y0jiu0RNizU8,100,"left, behind, below; 2.5m",No,No,Correct
+"Violin, fiddle",Y0jiu0RNizU8,120,"right, front, below; 2.5m",No,No,Correct
+"Violin, fiddle",Y0jiu0RNizU8,140,"right, behind, below; 3.5m",Yes,No,Incorrect
+"Violin, fiddle",Y0jiu0RNizU8,160,"right, front, above; 1.5m",No,No,Correct
+"Violin, fiddle",Y0jiu0RNizU8,180,"left, behind, below; 1.5m",No,No,Correct
+"Violin, fiddle",Y3kaCL9Zu7NY,0,"right, behind, below; 0m",No,No,Correct
+"Violin, fiddle",Y3kaCL9Zu7NY,20,"right, behind, below; 0.5m",No,No,Correct
+"Violin, fiddle",Y3kaCL9Zu7NY,40,"right, behind, above; 0.5m",No,Yes,Incorrect
+"Violin, fiddle",Y3kaCL9Zu7NY,60,"right, front, below; 0.5m",No,Yes,Incorrect
+"Violin, fiddle",Y3kaCL9Zu7NY,80,"right, behind, above; 1m",No,No,Correct
+"Violin, fiddle",Y3kaCL9Zu7NY,100,"right, behind, below; 1.5m",No,No,Correct
+"Violin, fiddle",Y3kaCL9Zu7NY,120,"right, front, below; 1.5m",No,No,Correct
+"Violin, fiddle",Y3kaCL9Zu7NY,140,"right, behind, below; 1.5m",No,No,Correct
+"Violin, fiddle",Y3kaCL9Zu7NY,160,"right, behind, below; 0m",No,No,Correct
+"Violin, fiddle",Y3kaCL9Zu7NY,180,"left, behind, below; 0.5m",No,No,Correct
+Flute,Y-sbrgNGuWXE,0,"right, front, above; 0.5m",No,No,Correct
+Flute,Y-sbrgNGuWXE,20,"right, front, below; 0.5m",Yes,No,Incorrect
+Flute,Y-sbrgNGuWXE,40,"right, front, above; 1m",Yes,Yes,Correct
+Flute,Y-sbrgNGuWXE,60,"right, front, below; 1.5m",Yes,Yes,Correct
+Flute,Y-sbrgNGuWXE,80,"right, behind, below; 2m",Yes,No,Incorrect
+Flute,Y-sbrgNGuWXE,100,"right, behind, below; 2m",Yes,No,Incorrect
+Flute,Y-sbrgNGuWXE,120,"right, front, above; 2.5m",Yes,No,Incorrect
+Flute,Y-sbrgNGuWXE,140,"right, behind, below; 1m",Yes,No,Incorrect
+Flute,Y-sbrgNGuWXE,160,"right, front, above; 0.5m",Yes,No,Incorrect
+Flute,Y-sbrgNGuWXE,180,"right, front, above; 1m",No,No,Correct
+Flute,Y0Rjyih3W0Is,0,"right, front, above; 1m",No,No,Correct
+Flute,Y0Rjyih3W0Is,20,"right, front, below; 1.5m",Yes,No,Incorrect
+Flute,Y0Rjyih3W0Is,40,"right, behind, below; 2m",No,Yes,Incorrect
+Flute,Y0Rjyih3W0Is,60,"right, front, below; 2m",Yes,Yes,Correct
+Flute,Y0Rjyih3W0Is,80,"right, behind, below; 2.5m",Yes,No,Incorrect
+Flute,Y0Rjyih3W0Is,100,"left, behind, below; 2.5m",No,No,Correct
+Flute,Y0Rjyih3W0Is,120,"right, front, below; 2m",Yes,No,Incorrect
+Flute,Y0Rjyih3W0Is,140,"right, behind, below; 2m",Yes,No,Incorrect
+Flute,Y0Rjyih3W0Is,160,"left, front, above; 1.5m",No,No,Correct
+Flute,Y0Rjyih3W0Is,180,"right, behind, below; 1m",No,No,Correct
+Drum,Yc1VzrBamRlY,0,"right, front, above; 1.5m",No,No,Correct
+Drum,Yc1VzrBamRlY,20,"right, front, below; 1.5m",No,No,Correct
+Drum,Yc1VzrBamRlY,40,"right, behind, below; 1.5m",No,Yes,Incorrect
+Drum,Yc1VzrBamRlY,60,"right, front, below; 2m",No,Yes,Incorrect
+Drum,Yc1VzrBamRlY,80,"right, behind, below; 2m",No,No,Correct
+Drum,Yc1VzrBamRlY,100,"left, behind, below; 2m",No,No,Correct
+Drum,Yc1VzrBamRlY,120,"right, front, below; 2m",No,No,Correct
+Drum,Yc1VzrBamRlY,140,"right, behind, below; 2.5m",No,No,Correct
+Drum,Yc1VzrBamRlY,160,"right, front, above; 1.5m",No,No,Correct
+Drum,Yc1VzrBamRlY,180,"right, behind, below; 1.5m",No,No,Correct
+Drum,Y1sBp9KhJbp4,0,"right, behind, above; 1m",No,No,Correct
+Drum,Y1sBp9KhJbp4,20,"right, front, below; 1m",No,No,Correct
+Drum,Y1sBp9KhJbp4,40,"right, behind, below; 1.5m",No,Yes,Incorrect
+Drum,Y1sBp9KhJbp4,60,"right, front, below; 2m",No,Yes,Incorrect
+Drum,Y1sBp9KhJbp4,80,"right, behind, below; 2m",No,No,Correct
+Drum,Y1sBp9KhJbp4,100,"right, front, below; 2m",No,No,Correct
+Drum,Y1sBp9KhJbp4,120,"right, behind, below; 2m",No,No,Correct
+Drum,Y1sBp9KhJbp4,140,"right, behind, below; 1.5m",No,No,Correct
+Drum,Y1sBp9KhJbp4,160,"right, front, above; 1m",No,No,Correct
+Drum,Y1sBp9KhJbp4,180,"right, behind, below; 1m",No,No,Correct
+Rain,Y2uIQLhORRns,0,"right, front, below; 1m",No,No,Correct
+Rain,Y2uIQLhORRns,20,"right, front, above; 1m",No,No,Correct
+Rain,Y2uIQLhORRns,40,"right, behind, above; 1m",No,Yes,Incorrect
+Rain,Y2uIQLhORRns,60,"right, front, below; 1.5m",No,Yes,Incorrect
+Rain,Y2uIQLhORRns,80,"right, behind, below; 1.5m",No,No,Correct
+Rain,Y2uIQLhORRns,100,"left, behind, below; 2.5m",No,No,Correct
+Rain,Y2uIQLhORRns,120,"right, front, above; 1.5m",No,No,Correct
+Rain,Y2uIQLhORRns,140,"right, behind, below; 1.5m",No,No,Correct
+Rain,Y2uIQLhORRns,160,"right, front, above; 1m",No,No,Correct
+Rain,Y2uIQLhORRns,180,"right, behind, below; 1.5m",No,No,Correct
+Rain,Y4kq5i-xUqaM,0,"right, front, above; 1.5m",No,No,Correct
+Rain,Y4kq5i-xUqaM,20,"right, front, below; 1m",No,No,Correct
+Rain,Y4kq5i-xUqaM,40,"right, front, above; 1.5m",No,Yes,Incorrect
+Rain,Y4kq5i-xUqaM,60,"right, front, below; 2m",No,Yes,Incorrect
+Rain,Y4kq5i-xUqaM,80,"right, behind, below; 2.5m",No,No,Correct
+Rain,Y4kq5i-xUqaM,100,"right, front, below; 2m",No,No,Correct
+Rain,Y4kq5i-xUqaM,120,"right, front, above; 2.5m",No,No,Correct
+Rain,Y4kq5i-xUqaM,140,"right, behind, below; 1.5m",Yes,No,Incorrect
+Rain,Y4kq5i-xUqaM,160,"right, front, above; 1.5m",No,No,Correct
+Rain,Y4kq5i-xUqaM,180,"right, behind, below; 1.5m",No,No,Correct
+Stream,Y17CpJxlwzNg,0,"left, front, above; 1m",No,No,Correct
+Stream,Y17CpJxlwzNg,20,"right, front, above; 1m",No,No,Correct
+Stream,Y17CpJxlwzNg,40,"right, behind, above; 1m",No,Yes,Incorrect
+Stream,Y17CpJxlwzNg,60,"left, front, below; 1.5m",No,Yes,Incorrect
+Stream,Y17CpJxlwzNg,80,"right, behind, above; 1.5m",No,No,Correct
+Stream,Y17CpJxlwzNg,100,"left, behind, below; 1.5m",No,No,Correct
+Stream,Y17CpJxlwzNg,120,"left, front, below; 1.5m",No,No,Correct
+Stream,Y17CpJxlwzNg,140,"right, behind, above; 1.5m",No,No,Correct
+Stream,Y17CpJxlwzNg,160,"right, front, above; 1m",No,No,Correct
+Stream,Y17CpJxlwzNg,180,"left, behind, below; 1m",No,No,Correct
+Stream,Y1OFOElP7bqc,0,"right, front, above; 1m",No,No,Correct
+Stream,Y1OFOElP7bqc,20,"right, front, above; 1m",No,No,Correct
+Stream,Y1OFOElP7bqc,40,"right, front, above; 1m",No,Yes,Incorrect
+Stream,Y1OFOElP7bqc,60,"right, front, above; 1.5m",No,Yes,Incorrect
+Stream,Y1OFOElP7bqc,80,"right, behind, above; 1.5m",No,No,Correct
+Stream,Y1OFOElP7bqc,100,"right, front, above; 1.5m",No,No,Correct
+Stream,Y1OFOElP7bqc,120,"right, front, above; 1.5m",No,No,Correct
+Stream,Y1OFOElP7bqc,140,"right, behind, above; 1.5m",No,No,Correct
+Stream,Y1OFOElP7bqc,160,"right, front, above; 1m",No,No,Correct
+Stream,Y1OFOElP7bqc,180,"left, behind, above; 1m",No,No,Correct
+Waterfall,Y-qxw8nbLj_0,0,"right, front, above; 0.5m",No,No,Correct
+Waterfall,Y-qxw8nbLj_0,20,"right, front, below; 1m",No,No,Correct
+Waterfall,Y-qxw8nbLj_0,40,"right, front, above; 1m",No,Yes,Incorrect
+Waterfall,Y-qxw8nbLj_0,60,"right, front, below; 1.5m",No,Yes,Incorrect
+Waterfall,Y-qxw8nbLj_0,80,"right, front, above; 1.5m",No,No,Correct
+Waterfall,Y-qxw8nbLj_0,100,"left, front, below; 1.5m",No,No,Correct
+Waterfall,Y-qxw8nbLj_0,120,"right, front, above; 1.5m",No,No,Correct
+Waterfall,Y-qxw8nbLj_0,140,"right, front, above; 1m",No,No,Correct
+Waterfall,Y-qxw8nbLj_0,160,"right, front, above; 1.5m",No,No,Correct
+Waterfall,Y-qxw8nbLj_0,180,"right, front, above; 1m",No,No,Correct
+Waterfall,Y0Y8TTBlRKkQ,0,"right, front, above; 1m",No,No,Correct
+Waterfall,Y0Y8TTBlRKkQ,20,"right, front, above; 0.5m",No,No,Correct
+Waterfall,Y0Y8TTBlRKkQ,40,"right, behind, above; 1.5m",No,Yes,Incorrect
+Waterfall,Y0Y8TTBlRKkQ,60,"right, front, below; 2m",No,Yes,Incorrect
+Waterfall,Y0Y8TTBlRKkQ,80,"right, behind, above; 3m",No,No,Correct
+Waterfall,Y0Y8TTBlRKkQ,100,"right, behind, above; 3.5m",No,No,Correct
+Waterfall,Y0Y8TTBlRKkQ,120,"right, behind, above; 2.5m",No,No,Correct
+Waterfall,Y0Y8TTBlRKkQ,140,"right, behind, above; 2m",No,No,Correct
+Waterfall,Y0Y8TTBlRKkQ,160,"right, front, above; 1m",No,No,Correct
+Waterfall,Y0Y8TTBlRKkQ,180,"right, behind, above; 1m",No,No,Correct
+Engine,Y-S1mCXpSsvc,0,"right, behind, above; 0.5m",No,No,Correct
+Engine,Y-S1mCXpSsvc,20,"right, front, above; 1m",No,No,Correct
+Engine,Y-S1mCXpSsvc,40,"right, behind, above; 1m",No,Yes,Incorrect
+Engine,Y-S1mCXpSsvc,60,"right, front, below; 1.5m",No,Yes,Incorrect
+Engine,Y-S1mCXpSsvc,80,"right, behind, above; 1.5m",Yes,No,Incorrect
+Engine,Y-S1mCXpSsvc,100,"right, front, above; 1.5m",No,No,Correct
+Engine,Y-S1mCXpSsvc,120,"right, front, above; 1.5m",Yes,No,Incorrect
+Engine,Y-S1mCXpSsvc,140,"right, behind, above; 1.5m",Yes,No,Incorrect
+Engine,Y-S1mCXpSsvc,160,"right, front, above; 1m",No,No,Correct
+Engine,Y-S1mCXpSsvc,180,"right, behind, above; 1m",No,No,Correct
+Engine,Y-ji1W2uf7iM,0,"right, front, above; 0.5m",No,No,Correct
+Engine,Y-ji1W2uf7iM,20,"right, front, above; 0.5m",No,No,Correct
+Engine,Y-ji1W2uf7iM,40,"right, behind, above; 1m",No,Yes,Incorrect
+Engine,Y-ji1W2uf7iM,60,"right, front, above; 1m",No,Yes,Incorrect
+Engine,Y-ji1W2uf7iM,80,"right, behind, below; 1.5m",No,No,Correct
+Engine,Y-ji1W2uf7iM,100,"right, behind, above; 2m",No,No,Correct
+Engine,Y-ji1W2uf7iM,120,"right, front, above; 1.5m",No,No,Correct
+Engine,Y-ji1W2uf7iM,140,"right, behind, above; 1m",No,No,Correct
+Engine,Y-ji1W2uf7iM,160,"right, front, above; 0.5m",No,No,Correct
+Engine,Y-ji1W2uf7iM,180,"right, behind, above; 1m",No,No,Correct
+Meow,Y3AwevAQzwcs,0,"right, front, above; 1m",No,No,Correct
+Meow,Y3AwevAQzwcs,20,"right, front, below; 1m",No,No,Correct
+Meow,Y3AwevAQzwcs,40,"right, front, above; 1m",No,Yes,Incorrect
+Meow,Y3AwevAQzwcs,60,"right, front, below; 2m",Yes,Yes,Correct
+Meow,Y3AwevAQzwcs,80,"right, behind, below; 2.5m",Yes,No,Incorrect
+Meow,Y3AwevAQzwcs,100,"left, front, below; 2m",No,No,Correct
+Meow,Y3AwevAQzwcs,120,"left, front, above; 2m",Yes,No,Incorrect
+Meow,Y3AwevAQzwcs,140,"right, behind, above; 1.5m",Yes,No,Incorrect
+Meow,Y3AwevAQzwcs,160,"left, front, above; 1m",No,No,Correct
+Meow,Y3AwevAQzwcs,180,"right, behind, above; 1.5m",No,No,Correct
+Meow,Yk1aqrzHl3qI,0,"left, front, above; 3.5m",No,No,Correct
+Meow,Yk1aqrzHl3qI,20,"right, front, below; 2m",No,No,Correct
+Meow,Yk1aqrzHl3qI,40,"right, front, above; 3.5m",No,Yes,Incorrect
+Meow,Yk1aqrzHl3qI,60,"left, front, below; 4.5m",No,Yes,Incorrect
+Meow,Yk1aqrzHl3qI,80,"left, behind, above; 10m",No,No,Correct
+Meow,Yk1aqrzHl3qI,100,"left, front, below; 10m",No,No,Correct
+Meow,Yk1aqrzHl3qI,120,"left, front, below; 1.5m",No,No,Correct
+Meow,Yk1aqrzHl3qI,140,"right, behind, above; 4.5m",No,No,Correct
+Meow,Yk1aqrzHl3qI,160,"right, front, above; 2.5m",No,No,Correct
+Meow,Yk1aqrzHl3qI,180,"left, behind, below; 3m",No,No,Correct
+"Bird vocalization, bird call, bird song",Y5GFPIlxS67k,0,"right, behind, below; 0.5m",No,No,Correct
+"Bird vocalization, bird call, bird song",Y5GFPIlxS67k,20,"right, front, below; 0.5m",No,No,Correct
+"Bird vocalization, bird call, bird song",Y5GFPIlxS67k,40,"right, behind, below; 1m",No,Yes,Incorrect
+"Bird vocalization, bird call, bird song",Y5GFPIlxS67k,60,"right, front, below; 1m",No,Yes,Incorrect
+"Bird vocalization, bird call, bird song",Y5GFPIlxS67k,80,"right, behind, below; 1.5m",No,No,Correct
+"Bird vocalization, bird call, bird song",Y5GFPIlxS67k,100,"left, behind, below; 1.5m",No,No,Correct
+"Bird vocalization, bird call, bird song",Y5GFPIlxS67k,120,"right, front, above; 1.5m",No,No,Correct
+"Bird vocalization, bird call, bird song",Y5GFPIlxS67k,140,"right, behind, below; 1m",No,No,Correct
+"Bird vocalization, bird call, bird song",Y5GFPIlxS67k,160,"left, front, below; 1m",No,No,Correct
+"Bird vocalization, bird call, bird song",Y5GFPIlxS67k,180,"left, behind, below; 0.5m",No,No,Correct
+"Bird vocalization, bird call, bird song",YB8AD5d7pXdM,0,"right, front, above; 1m",No,No,Correct
+"Bird vocalization, bird call, bird song",YB8AD5d7pXdM,20,"right, front, below; 1m",No,No,Correct
+"Bird vocalization, bird call, bird song",YB8AD5d7pXdM,40,"right, behind, above; 1.5m",No,Yes,Incorrect
+"Bird vocalization, bird call, bird song",YB8AD5d7pXdM,60,"right, behind, below; 1.5m",No,Yes,Incorrect
+"Bird vocalization, bird call, bird song",YB8AD5d7pXdM,80,"right, behind, below; 2m",No,No,Correct
+"Bird vocalization, bird call, bird song",YB8AD5d7pXdM,100,"left, behind, below; 2m",No,No,Correct
+"Bird vocalization, bird call, bird song",YB8AD5d7pXdM,120,"right, front, below; 1.5m",No,No,Correct
+"Bird vocalization, bird call, bird song",YB8AD5d7pXdM,140,"right, behind, below; 1.5m",No,No,Correct
+"Bird vocalization, bird call, bird song",YB8AD5d7pXdM,160,"right, behind, above; 1m",No,No,Correct
+"Bird vocalization, bird call, bird song",YB8AD5d7pXdM,180,"left, behind, below; 1m",No,No,Correct
+Alarm clock,Y6f1OGWQG9wc,0,"right, front, above; 4.5m",No,No,Correct
+Alarm clock,Y6f1OGWQG9wc,20,"right, front, below; 4.5m",No,No,Correct
+Alarm clock,Y6f1OGWQG9wc,40,"right, behind, above; 7.5m",No,Yes,Incorrect
+Alarm clock,Y6f1OGWQG9wc,60,"right, behind, below; 5m",No,Yes,Incorrect
+Alarm clock,Y6f1OGWQG9wc,80,"right, behind, below; 4.5m",No,No,Correct
+Alarm clock,Y6f1OGWQG9wc,100,"right, behind, below; 10m",No,No,Correct
+Alarm clock,Y6f1OGWQG9wc,120,"right, behind, below; 5m",No,No,Correct
+Alarm clock,Y6f1OGWQG9wc,140,"right, behind, below; 5m",No,No,Correct
+Alarm clock,Y6f1OGWQG9wc,160,"right, front, below; 4.5m",No,No,Correct
+Alarm clock,Y6f1OGWQG9wc,180,"left, behind, below; 6.5m",No,No,Correct
+Alarm clock,Y89-cWFtXz_U,0,"right, front, above; 1.5m",No,No,Correct
+Alarm clock,Y89-cWFtXz_U,20,"right, front, below; 1.5m",Yes,No,Incorrect
+Alarm clock,Y89-cWFtXz_U,40,"right, behind, above; 3.5m",Yes,Yes,Correct
+Alarm clock,Y89-cWFtXz_U,60,"right, front, below; 4.5m",Yes,Yes,Correct
+Alarm clock,Y89-cWFtXz_U,80,"right, behind, below; 2m",No,No,Correct
+Alarm clock,Y89-cWFtXz_U,100,"right, behind, below; 3m",No,No,Correct
+Alarm clock,Y89-cWFtXz_U,120,"right, front, below; 3.5m",Yes,No,Incorrect
+Alarm clock,Y89-cWFtXz_U,140,"right, behind, above; 4.5m",Yes,No,Incorrect
+Alarm clock,Y89-cWFtXz_U,160,"right, front, above; 2m",No,No,Correct
+Alarm clock,Y89-cWFtXz_U,180,"right, behind, below; 1.5m",No,No,Correct
+Clapping,Y1uRrh2ZClNY,0,"right, front, above; 0.5m",No,No,Correct
+Clapping,Y1uRrh2ZClNY,20,"right, front, above; 0.5m",No,No,Correct
+Clapping,Y1uRrh2ZClNY,40,"right, behind, above; 1m",No,Yes,Incorrect
+Clapping,Y1uRrh2ZClNY,60,"right, front, below; 1.5m",No,Yes,Incorrect
+Clapping,Y1uRrh2ZClNY,80,"right, behind, above; 1.5m",No,No,Correct
+Clapping,Y1uRrh2ZClNY,100,"left, behind, below; 1.5m",No,No,Correct
+Clapping,Y1uRrh2ZClNY,120,"right, front, above; 1.5m",No,No,Correct
+Clapping,Y1uRrh2ZClNY,140,"right, behind, above; 1m",No,No,Correct
+Clapping,Y1uRrh2ZClNY,160,"right, front, above; 0.5m",No,No,Correct
+Clapping,Y1uRrh2ZClNY,180,"left, behind, above; 0.5m",No,No,Correct
+Clapping,Y3EcfiEc08zY,0,"left, front, above; 2.5m",No,No,Correct
+Clapping,Y3EcfiEc08zY,20,"left, front, below; 2m",No,No,Correct
+Clapping,Y3EcfiEc08zY,40,"left, behind, above; 1.5m",No,Yes,Incorrect
+Clapping,Y3EcfiEc08zY,60,"left, front, below; 2m",No,Yes,Incorrect
+Clapping,Y3EcfiEc08zY,80,"left, behind, above; 2.5m",No,No,Correct
+Clapping,Y3EcfiEc08zY,100,"left, behind, below; 2.5m",No,No,Correct
+Clapping,Y3EcfiEc08zY,120,"left, front, below; 2m",No,No,Correct
+Clapping,Y3EcfiEc08zY,140,"left, behind, below; 2m",No,No,Correct
+Clapping,Y3EcfiEc08zY,160,"left, front, below; 2.5m",No,No,Correct
+Clapping,Y3EcfiEc08zY,180,"left, behind, below; 2.5m",No,No,Correct
+Laughter,Y3gCD4JFbxuo,0,"left, front, above; 1.5m",No,No,Correct
+Laughter,Y3gCD4JFbxuo,20,"left, front, below; 1.5m",No,No,Correct
+Laughter,Y3gCD4JFbxuo,40,"right, front, above; 2m",No,Yes,Incorrect
+Laughter,Y3gCD4JFbxuo,60,"right, front, above; 2.5m",No,Yes,Incorrect
+Laughter,Y3gCD4JFbxuo,80,"right, behind, above; 2.5m",Yes,No,Incorrect
+Laughter,Y3gCD4JFbxuo,100,"left, front, below; 2.5m",No,No,Correct
+Laughter,Y3gCD4JFbxuo,120,"right, front, below; 2.5m",No,No,Correct
+Laughter,Y3gCD4JFbxuo,140,"right, front, below; 2.5m",No,No,Correct
+Laughter,Y3gCD4JFbxuo,160,"right, front, below; 1.5m",No,No,Correct
+Laughter,Y3gCD4JFbxuo,180,"left, front, below; 2m",No,No,Correct
+Laughter,Y4AWUlyZP_CM,0,"right, front, above; 1m",No,No,Correct
+Laughter,Y4AWUlyZP_CM,20,"right, front, below; 1m",No,No,Correct
+Laughter,Y4AWUlyZP_CM,40,"right, front, above; 2m",Yes,Yes,Correct
+Laughter,Y4AWUlyZP_CM,60,"right, front, below; 2.5m",Yes,Yes,Correct
+Laughter,Y4AWUlyZP_CM,80,"right, behind, below; 2.5m",Yes,No,Incorrect
+Laughter,Y4AWUlyZP_CM,100,"left, behind, below; 3.5m",No,No,Correct
+Laughter,Y4AWUlyZP_CM,120,"right, front, below; 2m",Yes,No,Incorrect
+Laughter,Y4AWUlyZP_CM,140,"right, behind, below; 2.5m",Yes,No,Incorrect
+Laughter,Y4AWUlyZP_CM,160,"left, front, above; 1.5m",No,No,Correct
+Laughter,Y4AWUlyZP_CM,180,"left, behind, below; 1.5m",No,No,Correct
+Siren,YnG_fip-JlWs,0,"right, front, below; 0.5m",No,No,Correct
+Siren,YnG_fip-JlWs,20,"right, front, below; 0.5m",No,No,Correct
+Siren,YnG_fip-JlWs,40,"right, behind, above; 1m",Yes,Yes,Correct
+Siren,YnG_fip-JlWs,60,"right, front, below; 1.5m",Yes,Yes,Correct
+Siren,YnG_fip-JlWs,80,"right, behind, below; 1.5m",Yes,No,Incorrect
+Siren,YnG_fip-JlWs,100,"left, front, below; 1.5m",Yes,No,Incorrect
+Siren,YnG_fip-JlWs,120,"right, behind, below; 1.5m",Yes,No,Incorrect
+Siren,YnG_fip-JlWs,140,"right, behind, above; 1.5m",Yes,No,Incorrect
+Siren,YnG_fip-JlWs,160,"right, front, above; 1m",No,No,Correct
+Siren,YnG_fip-JlWs,180,"right, behind, below; 0.5m",No,No,Correct
+Siren,Y-6cTEqIcics,0,"left, front, above; 0.5m",No,No,Correct
+Siren,Y-6cTEqIcics,20,"left, front, below; 0.5m",No,No,Correct
+Siren,Y-6cTEqIcics,40,"right, behind, above; 1m",No,Yes,Incorrect
+Siren,Y-6cTEqIcics,60,"right, front, above; 1.5m",No,Yes,Incorrect
+Siren,Y-6cTEqIcics,80,"right, behind, below; 1.5m",No,No,Correct
+Siren,Y-6cTEqIcics,100,"left, behind, below; 1.5m",No,No,Correct
+Siren,Y-6cTEqIcics,120,"right, front, above; 1.5m",No,No,Correct
+Siren,Y-6cTEqIcics,140,"right, behind, below; 1m",No,No,Correct
+Siren,Y-6cTEqIcics,160,"right, front, above; 1m",No,No,Correct
+Siren,Y-6cTEqIcics,180,"left, behind, above; 1m",No,No,Correct
+Vacuum cleaner,Y-hA3ZkfDz30,0,"right, front, above; 1m",No,No,Correct
+Vacuum cleaner,Y-hA3ZkfDz30,20,"right, front, below; 1m",No,No,Correct
+Vacuum cleaner,Y-hA3ZkfDz30,40,"right, behind, above; 1.5m",Yes,Yes,Correct
+Vacuum cleaner,Y-hA3ZkfDz30,60,"right, front, below; 2m",No,Yes,Incorrect
+Vacuum cleaner,Y-hA3ZkfDz30,80,"right, behind, below; 2m",No,No,Correct
+Vacuum cleaner,Y-hA3ZkfDz30,100,"left, behind, below; 3m",No,No,Correct
+Vacuum cleaner,Y-hA3ZkfDz30,120,"right, front, below; 2m",No,No,Correct
+Vacuum cleaner,Y-hA3ZkfDz30,140,"right, behind, below; 2m",Yes,No,Incorrect
+Vacuum cleaner,Y-hA3ZkfDz30,160,"right, front, above; 1m",Yes,No,Incorrect
+Vacuum cleaner,Y-hA3ZkfDz30,180,"right, behind, above; 1m",No,No,Correct
+Vacuum cleaner,Y-kWlE2dkoxc,0,"right, front, below; 0.5m",No,No,Correct
+Vacuum cleaner,Y-kWlE2dkoxc,20,"right, front, below; 0.5m",Yes,No,Incorrect
+Vacuum cleaner,Y-kWlE2dkoxc,40,"right, front, above; 1m",Yes,Yes,Correct
+Vacuum cleaner,Y-kWlE2dkoxc,60,"right, front, below; 1.5m",Yes,Yes,Correct
+Vacuum cleaner,Y-kWlE2dkoxc,80,"right, front, below; 2m",Yes,No,Incorrect
+Vacuum cleaner,Y-kWlE2dkoxc,100,"right, front, below; 2m",No,No,Correct
+Vacuum cleaner,Y-kWlE2dkoxc,120,"right, front, below; 2m",Yes,No,Incorrect
+Vacuum cleaner,Y-kWlE2dkoxc,140,"right, front, below; 1.5m",No,No,Correct
+Vacuum cleaner,Y-kWlE2dkoxc,160,"right, front, below; 0.5m",Yes,No,Incorrect
+Vacuum cleaner,Y-kWlE2dkoxc,180,"right, behind, below; 1m",No,No,Correct
+Typing,YIrHeHYooRs8,0,"left, front, above; 1m",No,No,Correct
+Typing,YIrHeHYooRs8,20,"left, front, below; 1m",No,No,Correct
+Typing,YIrHeHYooRs8,40,"right, behind, above; 2m",No,Yes,Incorrect
+Typing,YIrHeHYooRs8,60,"right, front, below; 1.5m",No,Yes,Incorrect
+Typing,YIrHeHYooRs8,80,"right, behind, above; 2.5m",No,No,Correct
+Typing,YIrHeHYooRs8,100,"left, behind, below; 2.5m",No,No,Correct
+Typing,YIrHeHYooRs8,120,"right, front, above; 2.5m",Yes,No,Incorrect
+Typing,YIrHeHYooRs8,140,"right, behind, below; 2.5m",Yes,No,Incorrect
+Typing,YIrHeHYooRs8,160,"right, behind, below; 1.5m",No,No,Correct
+Typing,YIrHeHYooRs8,180,"right, behind, below; 1m",No,No,Correct
+Typing,YZzVYk4bLuwY,0,"right, front, above; 1.5m",No,No,Correct
+Typing,YZzVYk4bLuwY,20,"right, front, below; 1.5m",Yes,No,Incorrect
+Typing,YZzVYk4bLuwY,40,"right, behind, below; 2m",Yes,Yes,Correct
+Typing,YZzVYk4bLuwY,60,"right, front, below; 3.5m",Yes,Yes,Correct
+Typing,YZzVYk4bLuwY,80,"right, behind, below; 2m",Yes,No,Incorrect
+Typing,YZzVYk4bLuwY,100,"right, behind, below; 2.5m",Yes,No,Incorrect
+Typing,YZzVYk4bLuwY,120,"right, front, below; 2.5m",Yes,No,Incorrect
+Typing,YZzVYk4bLuwY,140,"right, behind, below; 3m",Yes,No,Incorrect
+Typing,YZzVYk4bLuwY,160,"right, front, above; 2m",No,No,Correct
+Typing,YZzVYk4bLuwY,180,"right, behind, below; 1.5m",No,No,Correct

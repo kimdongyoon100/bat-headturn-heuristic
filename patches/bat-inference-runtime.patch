@@ -1,0 +1,154 @@
+diff --git a/examples/seld_spatialsoundqa/model/slam_model_seld.py b/examples/seld_spatialsoundqa/model/slam_model_seld.py
+index 9c396c9..04e40ff 100644
+--- a/examples/seld_spatialsoundqa/model/slam_model_seld.py
++++ b/examples/seld_spatialsoundqa/model/slam_model_seld.py
+@@ -15,6 +15,8 @@ from slam_llm.utils.train_utils import print_model_size
+ logger = logging.getLogger(__name__)
+ 
+ def model_factory(train_config, model_config, **kwargs):
++    if not train_config.freeze_encoder:
++        raise ValueError("SpatialAST.forward is no_grad: encoder finetuning is not supported in this reproduction path")
+     # return necessary components for training
+     tokenizer = setup_tokenizer(train_config, model_config, **kwargs)
+ 
+@@ -37,13 +39,17 @@ def model_factory(train_config, model_config, **kwargs):
+         **kwargs,
+     )
+ 
++    # Optimizer states and trainable weights stay FP32 regardless of autocast dtype.
++    for parameter in model.parameters():
++        if parameter.requires_grad:
++            parameter.data = parameter.data.float()
+     ckpt_path = kwargs.get(
+         "ckpt_path", None
+     )  # FIX(MZY): load model ckpt(mainly projector, related to model_checkpointing/checkpoint_handler.py: save_model_checkpoint_peft)
+     if ckpt_path is not None:
+         logger.info("loading other parts from: {}".format(ckpt_path))
+-        ckpt_dict = torch.load(ckpt_path, map_location="cpu")
+-        model.load_state_dict(ckpt_dict, strict=False)
++        from slam_llm.bat_inference_checkpoint import load_partial
++        load_partial(model, ckpt_path, kwargs.get("checkpoint_report"))
+ 
+     print_model_size(
+         model,
+@@ -75,4 +81,9 @@ class slam_model_seld(slam_model):
+             train_config,
+             model_config,
+             **kwargs
+-        )
+\ No newline at end of file
++        )
++    def train(self, mode=True):
++        super().train(mode)
++        if self.train_config.freeze_encoder:
++            self.encoder.eval()
++        return self
+diff --git a/examples/seld_spatialsoundqa/seld_config.py b/examples/seld_spatialsoundqa/seld_config.py
+index 65741a4..ee768c5 100644
+--- a/examples/seld_spatialsoundqa/seld_config.py
++++ b/examples/seld_spatialsoundqa/seld_config.py
+@@ -11,6 +11,7 @@ class ModelConfig:
+     llm_path: str = "PATH/to/LLAMA/7B"
+     llm_type: str = "decoder_only"
+     llm_dim: int = 4096
++    llm_dtype: str = "float32"
+     
+     encoder_name: Optional[str] = None
+     encoder_ckpt: Optional[str] = None
+diff --git a/src/slam_llm/bat_inference_checkpoint.py b/src/slam_llm/bat_inference_checkpoint.py
+new file mode 100644
+index 0000000..6cc5468
+--- /dev/null
++++ b/src/slam_llm/bat_inference_checkpoint.py
+@@ -0,0 +1,55 @@
++"""Inference-only extraction of the audited BAT partial-checkpoint loader.
++
++The loading checks and checkpoint-report fields are unchanged from the runtime
++used for the saved experiment. Training/restart utilities are intentionally absent.
++"""
++import hashlib
++import json
++from pathlib import Path
++
++import torch
++
++def sha256_file(path):
++    h = hashlib.sha256()
++    with open(path, 'rb') as f:
++        for chunk in iter(lambda: f.read(8*1024*1024), b''):
++            h.update(chunk)
++    return h.hexdigest()
++
++def load_partial(model, path, report_path=None):
++    payload = torch.load(path, map_location='cpu', weights_only=True)
++    state = payload['model'] if payload.get('format') == 'bat-training-v1' else payload
++    if not isinstance(state, dict) or not all(isinstance(v, torch.Tensor) for v in state.values()):
++        raise ValueError('Expected a tensor state dict or bat-training-v1 checkpoint')
++    current = model.state_dict()
++    required = {n for n,p in model.named_parameters() if p.requires_grad}
++    missing_required = sorted(required-set(state))
++    unexpected = sorted(set(state)-set(current))
++    mismatches = {k:[list(v.shape),list(current[k].shape)] for k,v in state.items()
++                  if k in current and v.shape != current[k].shape}
++    report = {'path':str(Path(path).resolve()), 'bytes':Path(path).stat().st_size,
++        'sha256':sha256_file(path), 'keys':{k:list(v.shape) for k,v in state.items()},
++        'groups':{group:sum(test(k) for k in state) for group,test in {
++            'lora':lambda k:'lora_' in k,'adapter':lambda k:'adaption_' in k,
++            'projector':lambda k:k.startswith('encoder_projector.'),
++            'encoder':lambda k:k.startswith('encoder.')}.items()},
++        'missing_trainable_keys':missing_required,'unexpected_keys':unexpected,'shape_mismatches':mismatches,
++        'intentional_missing_frozen_keys': sorted(set(current)-set(state)-required)}
++    report['compatible'] = not (missing_required or unexpected or mismatches)
++    if report_path:
++        Path(report_path).parent.mkdir(parents=True, exist_ok=True)
++        Path(report_path).write_text(json.dumps(report,indent=2))
++    if not report['compatible']:
++        raise ValueError(f'Incompatible BAT checkpoint: missing trainable={missing_required[:4]}, '
++                         f'unexpected={unexpected[:4]}, shape mismatches={list(mismatches)[:4]}')
++    result = model.load_state_dict(state, strict=False)
++    expected_missing=set(report['intentional_missing_frozen_keys'])
++    auto_defaulted=expected_missing-set(result.missing_keys)
++    if set(result.missing_keys)-expected_missing or result.unexpected_keys or any(not k.endswith('.num_batches_tracked') for k in auto_defaulted):
++        raise RuntimeError('Unexpected load_state_dict result')
++    report['load_missing_keys']=result.missing_keys
++    report['load_unexpected_keys']=result.unexpected_keys
++    report['pytorch_defaulted_frozen_batchnorm_counters']=sorted(auto_defaulted)
++    if report_path: Path(report_path).write_text(json.dumps(report,indent=2))
++    model.bat_checkpoint_report = report
++    return report
+diff --git a/src/slam_llm/models/slam_model.py b/src/slam_llm/models/slam_model.py
+index 0aa93d3..9e6a5c2 100644
+--- a/src/slam_llm/models/slam_model.py
++++ b/src/slam_llm/models/slam_model.py
+@@ -145,6 +145,7 @@ def setup_llm(train_config, model_config, **kwargs):
+                     load_in_8bit=True if train_config.quantization else None,
+                     device_map="auto" if train_config.quantization else None,
+                     use_cache=use_cache,
++                    torch_dtype=getattr(torch, model_config.get("llm_dtype", "float32")),
+                 )
+             else:
+                 model = AutoModelForCausalLM.from_pretrained(
+@@ -152,6 +153,7 @@ def setup_llm(train_config, model_config, **kwargs):
+                     load_in_8bit=True if train_config.quantization else None,
+                     device_map="auto" if train_config.quantization else None,
+                     use_cache=use_cache,
++                    torch_dtype=getattr(torch, model_config.get("llm_dtype", "float32")),
+                 )
+         else:
+             llama_config = AutoConfig.from_pretrained(model_config.llm_path)
+@@ -176,6 +178,7 @@ def setup_llm(train_config, model_config, **kwargs):
+                 load_in_8bit=True if train_config.quantization else None,
+                 device_map="auto" if train_config.quantization else None,
+                 use_cache=use_cache,
++                torch_dtype=getattr(torch, model_config.get("llm_dtype", "float32")),
+             )
+         else:
+             model = AutoModelForCausalLM.from_pretrained(
+@@ -183,6 +186,7 @@ def setup_llm(train_config, model_config, **kwargs):
+                 load_in_8bit=True if train_config.quantization else None,
+                 device_map="auto" if train_config.quantization else None,
+                 use_cache=use_cache,
++                torch_dtype=getattr(torch, model_config.get("llm_dtype", "float32")),
+             )
+     if (train_config.enable_fsdp or train_config.enable_ddp) and train_config.use_fast_kernels:
+         """

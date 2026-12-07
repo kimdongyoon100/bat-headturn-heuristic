@@ -1,0 +1,7 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+# Unified diff context must preserve the upstream file's whitespace.
+*.patch text eol=lf -whitespace
+*.sh text eol=lf
+*.csv -text

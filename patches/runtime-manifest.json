@@ -1,0 +1,19 @@
+{
+  "upstream_url": "https://github.com/ddlBoJack/SLAM-LLM.git",
+  "upstream_commit": "a68e78f93a12a678438c8b43974fd987abb66927",
+  "patch_sha256": "e07c4890db172efb4be7d5035f99c36981e304a75c92a67e15d74c00433558c6",
+  "patched_files": {
+    "examples/seld_spatialsoundqa/model/slam_model_seld.py": "ab390d11422f6576884a0a793db9f33100544cf88b0102deb7f4f6a39bb8b007",
+    "examples/seld_spatialsoundqa/seld_config.py": "9259254b1869aaa26fe4b448de9ed261c7145fd3c84fc7d7f9adf29441fb9fab",
+    "src/slam_llm/bat_inference_checkpoint.py": "25474be9310388d82dd62ddf7dd1e2f63f125a33f1d09435eb1ed04497f0ab48",
+    "src/slam_llm/models/slam_model.py": "2ab3baec4711b73a3a26cc29e608e1c3ad1d6736a3bd485c408422c8ef1aa4f0"
+  },
+  "unchanged_files": {
+    "examples/seld_spatialsoundqa/dataset/spatial_audio_dataset.py": "eddc7e47793b30373977522fd5f2d6a170b9a3b277a09f41c859b7a1d365989b",
+    "src/slam_llm/models/encoder.py": "899957dffe5495de0f06cec3180f3a5e446dbf0e694c6910ca1d14ad435ecc51",
+    "src/slam_llm/models/projector.py": "9a1bef1ba8ba7119aa430fda3424aa11894c87f76a57b7dc156f965dc02bde23",
+    "src/slam_llm/models/SpatialAST/SpatialAST.py": "39dc43c3c60fc5e61bc27f8f806c09881661e5c3d8682f9427ebd2d58d3b4f6f",
+    "src/slam_llm/models/SpatialAST/vision_transformer.py": "9eeacebfda4df59806541244252a690372205822bfb3bdfc076180cab363aca3",
+    "src/slam_llm/utils/config_utils.py": "d1409fa79c50ed12947e61eada63677c8da429722436ef8e64b1e6c9157553eb"
+  }
+}
